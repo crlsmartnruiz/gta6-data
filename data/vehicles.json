@@ -1,5 +1,16 @@
 [
   {
+    "id": "55-vapid-stanier",
+    "name": "'55 Vapid Stanier",
+    "manufacturer": "Vapid",
+    "vehicle_class": "Sedan",
+    "price": null,
+    "notes": "Vapid's Stanier '55 is a 1950s sedan styled after the 1956 Ford Fairlane. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
+    "stats": {},
+    "source": "https://gta6intel.com/vehicles/55-vapid-stanier",
+    "updated_at": "2026-12-04T07:53:32.405456Z"
+  },
+  {
     "id": "67-vapid-dominator-buggy",
     "name": "'67 Vapid Dominator Buggy",
     "manufacturer": "Vapid",
@@ -8,7 +19,7 @@
     "notes": "A reworked take on the Vapid Dominator '65, built as a 1960s off-roader. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/67-vapid-dominator-buggy",
-    "updated_at": "2026-12-03T11:26:53.648300Z"
+    "updated_at": "2026-12-04T07:53:46.838763Z"
   },
   {
     "id": "95-grotti-cheetah",
@@ -19,7 +30,7 @@
     "notes": "Grotti's Cheetah '95 is a 1990s sports car styled after the Ferrari Testarossa. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/95-grotti-cheetah",
-    "updated_at": "2026-12-03T11:26:39.493978Z"
+    "updated_at": "2026-12-04T07:53:27.420576Z"
   },
   {
     "id": "airgator-airboat-09",
@@ -30,7 +41,7 @@
     "notes": "Airgator's Airboat 09 is a boat styled after the Diamondback Hunting & Fishing Airboat. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/airgator-airboat-09",
-    "updated_at": "2026-12-03T11:29:38.800597Z"
+    "updated_at": "2026-12-04T07:56:04.319078Z"
   },
   {
     "id": "airgator-airboat-police",
@@ -41,7 +52,7 @@
     "notes": "A law enforcement version of the Airgator Airboat 09, painted in wildlife officer and county sheriff colours for patrols on Leonida's swamps and shallows.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/airgator-airboat-police",
-    "updated_at": "2026-12-03T11:28:26.326135Z"
+    "updated_at": "2026-12-04T07:55:20.406157Z"
   },
   {
     "id": "airport-bus",
@@ -52,7 +63,7 @@
     "notes": "The Airport Bus is a modern service vehicle. A series regular, it carries sixteen people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/airport-bus",
-    "updated_at": "2026-12-03T11:31:40.476245Z"
+    "updated_at": "2026-12-04T07:57:57.898099Z"
   },
   {
     "id": "albany-alpha",
@@ -63,7 +74,7 @@
     "notes": "Albany's Alpha is a sports car styled after the Cadillac Sixteen. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-alpha",
-    "updated_at": "2026-12-03T11:29:40.094956Z"
+    "updated_at": "2026-12-04T07:56:05.494745Z"
   },
   {
     "id": "albany-buccaneer-65",
@@ -74,7 +85,7 @@
     "notes": "The Albany Buccaneer '65 is a 1960s muscle car with the look of the Ford Fairlane. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-buccaneer-65",
-    "updated_at": "2026-12-03T11:27:59.695927Z"
+    "updated_at": "2026-12-04T07:54:05.366766Z"
   },
   {
     "id": "albany-buccaneer-custom",
@@ -85,7 +96,7 @@
     "notes": "A reworked take on the Albany Buccaneer '65, built as a muscle car. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-buccaneer-custom",
-    "updated_at": "2026-12-03T11:32:45.993070Z"
+    "updated_at": "2026-12-04T07:58:35.703605Z"
   },
   {
     "id": "albany-cavalcade-xl",
@@ -96,7 +107,7 @@
     "notes": "The Albany Cavalcade XL is an SUV with the look of the 2023 Cadillac Escalade-V. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-cavalcade-xl",
-    "updated_at": "2026-12-03T11:28:07.067640Z"
+    "updated_at": "2026-12-04T07:54:21.261253Z"
   },
   {
     "id": "albany-devanity-59",
@@ -107,7 +118,7 @@
     "notes": "The Albany DeVanity '59 is a 1950s coupe with the look of the 1959 Cadillac Coupe de Ville. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-devanity-59",
-    "updated_at": "2026-12-03T11:27:33.363038Z"
+    "updated_at": "2026-12-04T07:54:12.451083Z"
   },
   {
     "id": "albany-emperor-85",
@@ -118,7 +129,7 @@
     "notes": "Albany's Emperor '85 is a 1980s sedan styled after the 1977-1980 Cadillac Sedan de Ville. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-emperor-85",
-    "updated_at": "2026-12-03T11:28:53.013737Z"
+    "updated_at": "2026-12-04T07:54:55.298241Z"
   },
   {
     "id": "albany-hermes-50",
@@ -129,7 +140,7 @@
     "notes": "Albany's Hermes '50 is a 1950s muscle car styled after the Mercury Eight (1949). It returns from earlier GTA games.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-hermes-50",
-    "updated_at": "2026-12-03T11:32:47.322109Z"
+    "updated_at": "2026-12-04T07:58:36.897149Z"
   },
   {
     "id": "albany-manana-77",
@@ -140,7 +151,7 @@
     "notes": "A 1970s classic sports car from Albany, modelled on the Buick LeSabre. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-manana-77",
-    "updated_at": "2026-12-03T11:27:34.184798Z"
+    "updated_at": "2026-12-04T07:54:22.410973Z"
   },
   {
     "id": "albany-primo",
@@ -151,7 +162,7 @@
     "notes": "Albany's Primo is a sedan styled after the late 80's Pontiac Bonneville. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-primo",
-    "updated_at": "2026-12-03T11:29:41.477207Z"
+    "updated_at": "2026-12-04T07:56:06.936315Z"
   },
   {
     "id": "albany-v-str",
@@ -162,7 +173,7 @@
     "notes": "Albany's V-STR is a sports car styled after the 2019 Cadillac CTS-V. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/albany-v-str",
-    "updated_at": "2026-12-03T11:27:35.739243Z"
+    "updated_at": "2026-12-04T07:54:13.643537Z"
   },
   {
     "id": "amloco-ge-genesis",
@@ -173,7 +184,7 @@
     "notes": "The Amloco (GE Genesis) is a service vehicle with the look of the GE Genesis. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/amloco-ge-genesis",
-    "updated_at": "2026-12-03T11:30:39.839624Z"
+    "updated_at": "2026-12-04T07:56:55.962952Z"
   },
   {
     "id": "annis-elegy-90",
@@ -184,7 +195,7 @@
     "notes": "The Annis Elegy '90 is a 1990s sports car with the look of the Nissan Skyline GT-R. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/annis-elegy-90",
-    "updated_at": "2026-12-03T11:26:47.622877Z"
+    "updated_at": "2026-12-04T07:53:36.914011Z"
   },
   {
     "id": "annis-hellion-95",
@@ -195,7 +206,7 @@
     "notes": "A 1990s off-roader from Annis, modelled on the Nissan Patrol Safari Y6. Returning from past games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/annis-hellion-95",
-    "updated_at": "2026-12-03T11:26:37.821996Z"
+    "updated_at": "2026-12-04T07:53:28.542417Z"
   },
   {
     "id": "annis-venturas-blvd-elegy-90",
@@ -206,7 +217,7 @@
     "notes": "Annis' Venturas BLVD Elegy '90 is a 1990s sports car styled after the Nissan Skyline GT-R. New to the series in GTA 6, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/annis-venturas-blvd-elegy-90",
-    "updated_at": "2026-12-03T11:26:26.626133Z"
+    "updated_at": "2026-12-04T07:53:19.315008Z"
   },
   {
     "id": "ascot-paragon",
@@ -217,7 +228,7 @@
     "notes": "The Ascot Paragon is a sports car with the look of the 2018 Bentley Continental GT. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ascot-paragon",
-    "updated_at": "2026-12-03T11:26:36.266509Z"
+    "updated_at": "2026-12-04T07:53:26.068959Z"
   },
   {
     "id": "benefactor-dubsta",
@@ -228,7 +239,7 @@
     "notes": "An SUV from Benefactor, modelled on the Mercedes-Benz G-Class. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/benefactor-dubsta",
-    "updated_at": "2026-12-03T11:27:17.339456Z"
+    "updated_at": "2026-12-04T07:53:51.397424Z"
   },
   {
     "id": "benefactor-schafter-s",
@@ -239,7 +250,7 @@
     "notes": "The Benefactor Schafter S is a sedan with the look of the Mercedes-Benz C Class (W205). First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/benefactor-schafter-s",
-    "updated_at": "2026-12-03T11:27:10.169710Z"
+    "updated_at": "2026-12-04T07:53:52.700869Z"
   },
   {
     "id": "benefactor-schafter-v12",
@@ -250,7 +261,7 @@
     "notes": "A sedan from Benefactor, modelled on the Mercedes-Benz S 63/S 65 AMG (W221). Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/benefactor-schafter-v12",
-    "updated_at": "2026-12-03T11:28:09.747143Z"
+    "updated_at": "2026-12-04T07:54:15.607169Z"
   },
   {
     "id": "benefactor-spritz",
@@ -261,7 +272,7 @@
     "notes": "Benefactor's Spritz is a van. New to the series in GTA 6, it carries ten people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/benefactor-spritz",
-    "updated_at": "2026-12-03T11:34:11.181021Z"
+    "updated_at": "2026-12-04T07:59:09.063015Z"
   },
   {
     "id": "benefactor-xls",
@@ -272,7 +283,7 @@
     "notes": "An SUV from Benefactor, modelled on the Mercedes-Benz GL-Class. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/benefactor-xls",
-    "updated_at": "2026-12-03T11:28:11.029662Z"
+    "updated_at": "2026-12-04T07:54:31.616723Z"
   },
   {
     "id": "bf-bandito-77",
@@ -283,7 +294,7 @@
     "notes": "A restored 1970s BF off-roader that makes its debut in GTA 6. It is quick off the line and at its best away from tarmac.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bf-bandito-77",
-    "updated_at": "2026-12-03T11:27:04.577349Z"
+    "updated_at": "2026-12-04T07:54:00.452474Z"
   },
   {
     "id": "bf-greta",
@@ -294,7 +305,7 @@
     "notes": "The BF Greta is a sedan with the look of the sixth-generation Volkswagen Jetta. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bf-greta",
-    "updated_at": "2026-12-03T11:28:08.393189Z"
+    "updated_at": "2026-12-04T07:54:14.426342Z"
   },
   {
     "id": "bf-injection-73",
@@ -305,7 +316,7 @@
     "notes": "The BF Injection '73 is a 1970s off-roader with the look of the VW \"Baja Bugs\". A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bf-injection-73",
-    "updated_at": "2026-12-03T11:28:27.674012Z"
+    "updated_at": "2026-12-04T07:54:56.390583Z"
   },
   {
     "id": "bf-surfer",
@@ -316,7 +327,7 @@
     "notes": "The BF Surfer is a van with the look of the Volkswagen Type 2. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bf-surfer",
-    "updated_at": "2026-12-03T11:29:42.916106Z"
+    "updated_at": "2026-12-04T07:54:57.736018Z"
   },
   {
     "id": "blimp",
@@ -327,7 +338,7 @@
     "notes": "An airship reported to appear in the first Grand Theft Auto VI trailer, returning from GTA V as a slow, iconic aircraft over the city skyline.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/blimp",
-    "updated_at": "2026-12-03T11:26:15.538347Z"
+    "updated_at": "2026-12-04T07:53:09.385908Z"
   },
   {
     "id": "bmx",
@@ -338,7 +349,7 @@
     "notes": "A bicycle from Tuff, modelled on the BMX bike. Returning from past games, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bmx",
-    "updated_at": "2026-12-03T11:28:54.574754Z"
+    "updated_at": "2026-12-04T07:55:21.573447Z"
   },
   {
     "id": "boat-trailer",
@@ -349,7 +360,7 @@
     "notes": "A road trailer for towing small boats to the slipway, back from earlier games and seen in Trailer 1 and the launch trailer.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/boat-trailer",
-    "updated_at": "2026-12-03T11:30:41.464199Z"
+    "updated_at": "2026-12-04T07:56:08.132986Z"
   },
   {
     "id": "bombora-s23-ccs",
@@ -360,7 +371,7 @@
     "notes": "Bombora's S23 CCS is a boat styled after the Contender 25 Bay. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bombora-s23-ccs",
-    "updated_at": "2026-12-03T11:30:42.831290Z"
+    "updated_at": "2026-12-04T07:56:09.225679Z"
   },
   {
     "id": "bottcher-buzzard-attack-chopper",
@@ -371,7 +382,7 @@
     "notes": "A helicopter from Bottcher, modelled on the MD Helicopters AH-6 Little Bird. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bottcher-buzzard-attack-chopper",
-    "updated_at": "2026-12-03T11:33:29.167313Z"
+    "updated_at": "2026-12-04T07:58:39.152757Z"
   },
   {
     "id": "bottcher-police-buzzard",
@@ -382,7 +393,7 @@
     "notes": "The police version of the Bottcher Buzzard Attack Chopper, a helicopter used by Leonida law enforcement. A newcomer in GTA 6, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bottcher-police-buzzard",
-    "updated_at": "2026-12-03T11:31:41.839002Z"
+    "updated_at": "2026-12-04T07:57:59.184785Z"
   },
   {
     "id": "box-trailer",
@@ -393,7 +404,7 @@
     "notes": "An enclosed box trailer hauled by semi trucks, returning from earlier games and seen in Trailer 1 and the launch trailer.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/box-trailer",
-    "updated_at": "2026-12-03T11:31:43.423961Z"
+    "updated_at": "2026-12-04T07:56:57.055140Z"
   },
   {
     "id": "bravado-banshee",
@@ -404,7 +415,7 @@
     "notes": "Bravado's Banshee is a sports car styled after the Dodge Viper. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-banshee",
-    "updated_at": "2026-12-03T11:28:57.443312Z"
+    "updated_at": "2026-12-04T07:54:32.935861Z"
   },
   {
     "id": "bravado-bison",
@@ -415,7 +426,7 @@
     "notes": "The Bravado Bison is a pickup truck with the look of the Dodge Ram Quad Cab (4th Gen). A series regular, it seats six and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bison",
-    "updated_at": "2026-12-03T11:28:58.867275Z"
+    "updated_at": "2026-12-04T07:54:59.300033Z"
   },
   {
     "id": "bravado-bison-1800",
@@ -426,7 +437,7 @@
     "notes": "The Bravado Bison 1800 is a pickup truck with the look of the Ram 1500 (DT). First appearing in GTA 6, it seats six and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bison-1800",
-    "updated_at": "2026-12-03T11:26:23.850337Z"
+    "updated_at": "2026-12-04T07:53:15.608873Z"
   },
   {
     "id": "bravado-bison-1800-police",
@@ -437,7 +448,7 @@
     "notes": "The police version of the Bravado Bison 1800, used by Leonida law enforcement. A newcomer in GTA 6, it seats six and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bison-1800-police",
-    "updated_at": "2026-12-03T11:29:00.463181Z"
+    "updated_at": "2026-12-04T07:55:22.358357Z"
   },
   {
     "id": "bravado-bison-3800",
@@ -448,7 +459,7 @@
     "notes": "The Bravado Bison 3800 is a pickup truck with the look of the fifth-generation Ram 3500 dually. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bison-3800",
-    "updated_at": "2026-12-03T11:26:28.101829Z"
+    "updated_at": "2026-12-04T07:53:18.053695Z"
   },
   {
     "id": "bravado-bison-900-95",
@@ -459,7 +470,7 @@
     "notes": "Bravado's Bison 900 '95 is a 1990s pickup truck styled after the Dodge Ram (2nd Gen). New to the series in GTA 6, it seats six and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bison-900-95",
-    "updated_at": "2026-12-03T11:27:43.950287Z"
+    "updated_at": "2026-12-04T07:54:34.125265Z"
   },
   {
     "id": "bravado-bison-900-95-lifted",
@@ -470,7 +481,7 @@
     "notes": "A reworked take on the Bravado Bison 900 '95, built as a 1990s off-roader. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bison-900-95-lifted",
-    "updated_at": "2026-12-03T11:27:11.682015Z"
+    "updated_at": "2026-12-04T07:54:06.615798Z"
   },
   {
     "id": "bravado-bogan",
@@ -481,7 +492,7 @@
     "notes": "The Bravado Bogan is a sedan with the look of the second-generation Dodge Stratus. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-bogan",
-    "updated_at": "2026-12-03T11:34:32.441625Z"
+    "updated_at": "2026-12-04T08:00:03.131945Z"
   },
   {
     "id": "bravado-buffalo-07",
@@ -492,7 +503,7 @@
     "notes": "The Bravado Buffalo '07 is a modern sports car with the look of the Dodge Charger. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-buffalo-07",
-    "updated_at": "2026-12-03T11:27:18.792814Z"
+    "updated_at": "2026-12-04T07:55:00.483472Z"
   },
   {
     "id": "bravado-buffalo-19",
@@ -503,7 +514,7 @@
     "notes": "A modern muscle car from Bravado, modelled on the 2015 Dodge Charger. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-buffalo-19",
-    "updated_at": "2026-12-03T11:29:02.275689Z"
+    "updated_at": "2026-12-04T07:55:01.676266Z"
   },
   {
     "id": "bravado-buffalo-19-pursuit",
@@ -514,7 +525,7 @@
     "notes": "The police version of the Bravado Buffalo '19, used by Leonida law enforcement. First appearing in GTA 6, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-buffalo-19-pursuit",
-    "updated_at": "2026-12-03T11:29:44.417650Z"
+    "updated_at": "2026-12-04T07:56:58.357007Z"
   },
   {
     "id": "bravado-dorado",
@@ -525,7 +536,7 @@
     "notes": "The Bravado Dorado is an SUV with the look of the 1st-generation Dodge Durango. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-dorado",
-    "updated_at": "2026-12-03T11:28:12.335976Z"
+    "updated_at": "2026-12-04T07:54:35.308208Z"
   },
   {
     "id": "bravado-gauntlet-custom-69",
@@ -536,7 +547,7 @@
     "notes": "The Bravado Gauntlet Custom '69 is a 1960s muscle car with the look of the first-generation Dodge Challenger. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-gauntlet-custom-69",
-    "updated_at": "2026-12-03T11:27:36.996104Z"
+    "updated_at": "2026-12-04T07:54:16.826490Z"
   },
   {
     "id": "bravado-gauntlet-hellfire",
@@ -547,7 +558,7 @@
     "notes": "The Bravado Gauntlet Hellfire is a muscle car with the look of the 2018 Dodge Challenger SRT Demon. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-gauntlet-hellfire",
-    "updated_at": "2026-12-03T11:28:13.973190Z"
+    "updated_at": "2026-12-04T07:54:36.514230Z"
   },
   {
     "id": "bravado-gresley-xt",
@@ -558,7 +569,7 @@
     "notes": "An SUV from Bravado, modelled on the third-generation Dodge Durango. A newcomer in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-gresley-xt",
-    "updated_at": "2026-12-03T11:27:13.017893Z"
+    "updated_at": "2026-12-04T07:54:07.723606Z"
   },
   {
     "id": "bravado-police-cruiser-buffalo",
@@ -569,7 +580,7 @@
     "notes": "The police version of the Bravado Buffalo '07, used by Leonida law enforcement. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-police-cruiser-buffalo",
-    "updated_at": "2026-12-03T11:31:44.755172Z"
+    "updated_at": "2026-12-04T07:58:40.231454Z"
   },
   {
     "id": "bravado-police-gauntlet-interceptor",
@@ -580,7 +591,7 @@
     "notes": "The police version of the Bravado Gauntlet Hellfire, used by Leonida law enforcement. First appearing in GTA 6, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-police-gauntlet-interceptor",
-    "updated_at": "2026-12-03T11:29:46.035109Z"
+    "updated_at": "2026-12-04T07:56:10.018288Z"
   },
   {
     "id": "bravado-rumpo-custom",
@@ -591,7 +602,7 @@
     "notes": "The Bravado Rumpo Custom is a van with the look of the GMC Vandura. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-rumpo-custom",
-    "updated_at": "2026-12-03T11:29:03.773823Z"
+    "updated_at": "2026-12-04T07:55:23.717260Z"
   },
   {
     "id": "bravado-sojourn",
@@ -602,7 +613,7 @@
     "notes": "Bravado's Sojourn is a van styled after the fifth-generation Dodge Grand Caravan. New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-sojourn",
-    "updated_at": "2026-12-03T11:27:05.962998Z"
+    "updated_at": "2026-12-04T07:53:45.513632Z"
   },
   {
     "id": "bravado-sojourn-taxi",
@@ -613,7 +624,7 @@
     "notes": "The taxi version of the Unnamed Bravado minivan, working as a cab around Leonida. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-sojourn-taxi",
-    "updated_at": "2026-12-03T11:34:12.467000Z"
+    "updated_at": "2026-12-04T08:00:04.734854Z"
   },
   {
     "id": "bravado-youga",
@@ -624,7 +635,7 @@
     "notes": "The Bravado Youga is a van with the look of the Dodge Ram Van (Dodge B-Series). A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-youga",
-    "updated_at": "2026-12-03T11:31:46.162234Z"
+    "updated_at": "2026-12-04T07:58:00.320014Z"
   },
   {
     "id": "bravado-youga-74",
@@ -635,7 +646,7 @@
     "notes": "Bravado's Youga '74 is a 1970s van styled after the Ford Ecoline (2nd gen). Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-youga-74",
-    "updated_at": "2026-12-03T11:34:13.832984Z"
+    "updated_at": "2026-12-04T08:00:06.282734Z"
   },
   {
     "id": "bravado-youga-xl-79",
@@ -646,7 +657,7 @@
     "notes": "A long-wheelbase 1970s Bravado van in the style of a second-generation Dodge Ram Van. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/bravado-youga-xl-79",
-    "updated_at": "2026-12-03T11:27:45.230523Z"
+    "updated_at": "2026-12-04T07:55:25.113171Z"
   },
   {
     "id": "brute-boxville",
@@ -657,7 +668,7 @@
     "notes": "The Brute Boxville is a van with the look of the GMC Step Van. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-boxville",
-    "updated_at": "2026-12-03T11:32:48.877619Z"
+    "updated_at": "2026-12-04T07:58:41.338233Z"
   },
   {
     "id": "brute-camper",
@@ -668,7 +679,7 @@
     "notes": "The Brute Camper is a van with the look of the 1996-2002 Chevrolet Express. A series regular, it seats two and uses front-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-camper",
-    "updated_at": "2026-12-03T11:31:47.672316Z"
+    "updated_at": "2026-12-04T07:56:11.200493Z"
   },
   {
     "id": "brute-police-riot",
@@ -679,7 +690,7 @@
     "notes": "An emergency vehicle used by Leonida law enforcement, modelled on the Lenco BEAR. Returning from past games, it carries eight people and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-police-riot",
-    "updated_at": "2026-12-03T11:29:47.722762Z"
+    "updated_at": "2026-12-04T07:56:59.467204Z"
   },
   {
     "id": "brute-rental-shuttle-bus",
@@ -690,7 +701,7 @@
     "notes": "The Brute Rental Shuttle Bus is a service vehicle with the look of the 1996-2002 Chevrolet Express. A series regular, it carries ten people and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-rental-shuttle-bus",
-    "updated_at": "2026-12-03T11:31:49.253946Z"
+    "updated_at": "2026-12-04T07:58:01.439006Z"
   },
   {
     "id": "brute-tanker-trailer",
@@ -701,7 +712,7 @@
     "notes": "A Brute tanker trailer that carries fuel and liquids behind semi trucks, returning from earlier games.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-tanker-trailer",
-    "updated_at": "2026-12-03T11:32:50.352990Z"
+    "updated_at": "2026-12-04T07:58:42.631440Z"
   },
   {
     "id": "brute-tipper",
@@ -712,7 +723,7 @@
     "notes": "The Brute Tipper is an industrial vehicle with the look of the Chevy Kodiak/GMC TopKick. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-tipper",
-    "updated_at": "2026-12-03T11:31:50.709137Z"
+    "updated_at": "2026-12-04T07:58:02.756373Z"
   },
   {
     "id": "brute-utility-truck",
@@ -723,7 +734,7 @@
     "notes": "A utility vehicle, spotted in the Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/brute-utility-truck",
-    "updated_at": "2026-12-03T11:32:52.193222Z"
+    "updated_at": "2026-12-04T07:58:43.702049Z"
   },
   {
     "id": "btn-delmar",
@@ -734,7 +745,7 @@
     "notes": "The BTN Delmar is a boat with the look of the Hyundai 5000 (container ship). GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/btn-delmar",
-    "updated_at": "2026-12-03T11:33:27.829310Z"
+    "updated_at": "2026-12-04T07:58:38.010429Z"
   },
   {
     "id": "buckingham-dh-7-iron-mule",
@@ -745,7 +756,7 @@
     "notes": "A large twin-rotor Buckingham transport helicopter, shown hauling supplies through the air in the launch trailer.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-dh-7-iron-mule",
-    "updated_at": "2026-12-03T11:31:52.099326Z"
+    "updated_at": "2026-12-04T07:58:03.972036Z"
   },
   {
     "id": "buckingham-jubilee",
@@ -756,7 +767,7 @@
     "notes": "The Buckingham Jubilee is an SUV with the look of the Rolls-Royce Cullinan. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-jubilee",
-    "updated_at": "2026-12-03T11:27:46.581664Z"
+    "updated_at": "2026-12-04T07:54:08.927208Z"
   },
   {
     "id": "buckingham-luxor",
@@ -767,7 +778,7 @@
     "notes": "Buckingham's Luxor is a plane styled after the Learjet 45. Back from earlier GTA games, it carries ten people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-luxor",
-    "updated_at": "2026-12-03T11:32:53.678927Z"
+    "updated_at": "2026-12-04T07:58:05.265135Z"
   },
   {
     "id": "buckingham-maverick",
@@ -778,7 +789,7 @@
     "notes": "The Buckingham Maverick is a helicopter with the look of the Bell 206L Longranger. A series regular, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-maverick",
-    "updated_at": "2026-12-03T11:30:44.058509Z"
+    "updated_at": "2026-12-04T07:57:00.815266Z"
   },
   {
     "id": "buckingham-police-maverick",
@@ -789,7 +800,7 @@
     "notes": "The police version of the Buckingham Maverick, a helicopter used by Leonida law enforcement. A series regular, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-police-maverick",
-    "updated_at": "2026-12-03T11:32:55.207287Z"
+    "updated_at": "2026-12-04T07:58:44.869366Z"
   },
   {
     "id": "buckingham-shamal",
@@ -800,7 +811,7 @@
     "notes": "The Buckingham Shamal is a plane with the look of the Learjet 45. A series regular, it carries ten people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-shamal",
-    "updated_at": "2026-12-03T11:31:53.351799Z"
+    "updated_at": "2026-12-04T07:58:06.322211Z"
   },
   {
     "id": "buckingham-supervolito",
@@ -811,7 +822,7 @@
     "notes": "Buckingham's SuperVolito is a helicopter styled after the Eurocopter EC145. Back from earlier GTA games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-supervolito",
-    "updated_at": "2026-12-03T11:31:54.669518Z"
+    "updated_at": "2026-12-04T07:58:45.948398Z"
   },
   {
     "id": "buckingham-swift",
@@ -822,7 +833,7 @@
     "notes": "A helicopter from Buckingham, modelled on the AgustaWestland AW109. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-swift",
-    "updated_at": "2026-12-03T11:33:51.872454Z"
+    "updated_at": "2026-12-04T07:59:10.322112Z"
   },
   {
     "id": "buckingham-valkyrie",
@@ -833,7 +844,7 @@
     "notes": "A helicopter from Buckingham, modelled on the Bell UH-1Y Venom/UH-1 Iroquois Huey/212/412. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-valkyrie",
-    "updated_at": "2026-12-03T11:33:30.449106Z"
+    "updated_at": "2026-12-04T07:59:11.681375Z"
   },
   {
     "id": "buckingham-volatus",
@@ -844,7 +855,7 @@
     "notes": "The Buckingham Volatus is a helicopter with the look of the Airbus Helicopters H160. A series regular, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-volatus",
-    "updated_at": "2026-12-03T11:33:31.955909Z"
+    "updated_at": "2026-12-04T07:58:47.004978Z"
   },
   {
     "id": "buckingham-windsor",
@@ -855,7 +866,7 @@
     "notes": "The Buckingham Windsor is a coupe with the look of the Rolls Royce Wraith. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-windsor",
-    "updated_at": "2026-12-03T11:29:05.156029Z"
+    "updated_at": "2026-12-04T07:55:02.998810Z"
   },
   {
     "id": "buckingham-windsor-drop",
@@ -866,7 +877,7 @@
     "notes": "A convertible from Buckingham, modelled on the Rolls-Royce Ghost & Rolls-Royce Dawn. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buckingham-windsor-drop",
-    "updated_at": "2026-12-03T11:26:54.915397Z"
+    "updated_at": "2026-12-04T07:53:40.981608Z"
   },
   {
     "id": "buster",
@@ -877,7 +888,7 @@
     "notes": "Whiffler's Buster is a service vehicle styled after the New Flyer Xcelsior. Back from earlier GTA games, it carries sixteen people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/buster",
-    "updated_at": "2026-12-03T11:30:45.413926Z"
+    "updated_at": "2026-12-04T07:56:12.477264Z"
   },
   {
     "id": "calder-cb69",
@@ -888,7 +899,7 @@
     "notes": "Calder's CB69 is a boat styled after the Horizon Power Catamarans PC60. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/calder-cb69",
-    "updated_at": "2026-12-03T11:35:03.834271Z"
+    "updated_at": "2026-12-04T08:00:21.679252Z"
   },
   {
     "id": "canis-crawler-82",
@@ -899,7 +910,7 @@
     "notes": "Canis' Crawler '82 is a 1980s pickup truck styled after the Jeep Scrambler (CJ-8). New to the series in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/canis-crawler-82",
-    "updated_at": "2026-12-03T11:26:22.581416Z"
+    "updated_at": "2026-12-04T07:53:14.820655Z"
   },
   {
     "id": "canis-kamacho",
@@ -910,7 +921,7 @@
     "notes": "The Canis Kamacho is an off-roader with the look of the Jeep Crew Chief 715 concept. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/canis-kamacho",
-    "updated_at": "2026-12-03T11:27:20.098905Z"
+    "updated_at": "2026-12-04T07:54:18.117638Z"
   },
   {
     "id": "canis-mesa",
@@ -921,7 +932,7 @@
     "notes": "Canis' Mesa is an SUV styled after the Jeep Wrangler. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/canis-mesa",
-    "updated_at": "2026-12-03T11:28:29.219630Z"
+    "updated_at": "2026-12-04T07:54:37.617391Z"
   },
   {
     "id": "canis-seminole-frontier",
@@ -932,7 +943,7 @@
     "notes": "An SUV from Canis, modelled on the 2nd-generation Jeep Cherokee (XJ). Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/canis-seminole-frontier",
-    "updated_at": "2026-12-03T11:29:49.025597Z"
+    "updated_at": "2026-12-04T07:55:26.225094Z"
   },
   {
     "id": "canis-terminus",
@@ -943,7 +954,7 @@
     "notes": "Canis' Terminus is an off-roader styled after the fourth-generation Jeep Wrangler Rubicon (JL). Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/canis-terminus",
-    "updated_at": "2026-12-03T11:27:07.423714Z"
+    "updated_at": "2026-12-04T07:53:53.880541Z"
   },
   {
     "id": "cartwright-biff",
@@ -954,7 +965,7 @@
     "notes": "The Cartwright Biff is a commercial truck with the look of the Kenworth T800. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/cartwright-biff",
-    "updated_at": "2026-12-03T11:30:46.760168Z"
+    "updated_at": "2026-12-04T07:56:13.709259Z"
   },
   {
     "id": "cartwright-hauler",
@@ -965,7 +976,7 @@
     "notes": "The Cartwright Hauler is a commercial truck with the look of the Freightliner. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/cartwright-hauler",
-    "updated_at": "2026-12-03T11:34:49.194815Z"
+    "updated_at": "2026-12-04T08:00:07.436603Z"
   },
   {
     "id": "clarion",
@@ -976,7 +987,7 @@
     "notes": "The Clarion is a boat with the look of the Cigarette 38 Top Gun. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/clarion",
-    "updated_at": "2026-12-03T11:34:50.549921Z"
+    "updated_at": "2026-12-04T08:00:08.562152Z"
   },
   {
     "id": "classique-stallion-68",
@@ -987,7 +998,7 @@
     "notes": "The Classique Stallion '68 is a 1960s muscle car with the look of the 1968-1972 Oldsmobile Cutlass. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/classique-stallion-68",
-    "updated_at": "2026-12-03T11:29:06.703892Z"
+    "updated_at": "2026-12-04T07:55:27.565850Z"
   },
   {
     "id": "coil-raiden",
@@ -998,7 +1009,7 @@
     "notes": "Coil's Raiden is an electric sports car styled after the Tesla Model S. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/coil-raiden",
-    "updated_at": "2026-12-03T11:27:47.915219Z"
+    "updated_at": "2026-12-04T07:54:23.479794Z"
   },
   {
     "id": "crest-kayak",
@@ -1009,7 +1020,7 @@
     "notes": "A boat from Crest, modelled on the Crescent Kayaks Splashback. A newcomer in GTA 6, it carries one person.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/crest-kayak",
-    "updated_at": "2026-12-03T11:30:48.206846Z"
+    "updated_at": "2026-12-04T07:58:48.463411Z"
   },
   {
     "id": "cruiser",
@@ -1020,7 +1031,7 @@
     "notes": "Walter's Cruiser is a bicycle. Back from earlier GTA games, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/cruiser",
-    "updated_at": "2026-12-03T11:34:51.785738Z"
+    "updated_at": "2026-12-04T08:00:09.708886Z"
   },
   {
     "id": "dashound",
@@ -1031,7 +1042,7 @@
     "notes": "A service vehicle from Whiffler, modelled on the MCI Renaissance E series bus. Returning from past games, it carries ten people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dashound",
-    "updated_at": "2026-12-03T11:30:49.552140Z"
+    "updated_at": "2026-12-04T07:56:15.058185Z"
   },
   {
     "id": "declasse-akane",
@@ -1042,7 +1053,7 @@
     "notes": "A coupe from Declasse, modelled on the Chevrolet Sonic hatchback. A newcomer in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-akane",
-    "updated_at": "2026-12-03T11:34:15.310603Z"
+    "updated_at": "2026-12-04T07:59:44.293046Z"
   },
   {
     "id": "declasse-ambulance-90s",
@@ -1053,7 +1064,7 @@
     "notes": "A 1990s Declasse ambulance that makes its series debut in GTA 6, an older alternative to the modern ambulances on Leonida's roads.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-ambulance-90s",
-    "updated_at": "2026-12-03T11:32:56.619607Z"
+    "updated_at": "2026-12-04T07:58:49.635125Z"
   },
   {
     "id": "declasse-bobcat-500-55",
@@ -1064,7 +1075,7 @@
     "notes": "A 1950s Declasse hot rod, new to the series in GTA 6. It is one of the pricier classics to register and carries a standard tracker.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-bobcat-500-55",
-    "updated_at": "2026-12-03T11:28:30.661960Z"
+    "updated_at": "2026-12-04T07:55:04.384488Z"
   },
   {
     "id": "declasse-bobcat-xl-84",
@@ -1075,7 +1086,7 @@
     "notes": "A 1980s pickup truck from Declasse, modelled on the fourth-generation Chevrolet C/K. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-bobcat-xl-84",
-    "updated_at": "2026-12-03T11:26:51.988051Z"
+    "updated_at": "2026-12-04T07:53:43.204680Z"
   },
   {
     "id": "declasse-burrito-98",
@@ -1086,7 +1097,7 @@
     "notes": "Declasse's Burrito '98 is a 1990s van styled after the Chevrolet Express. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-burrito-98",
-    "updated_at": "2026-12-03T11:27:14.327729Z"
+    "updated_at": "2026-12-04T07:54:01.242898Z"
   },
   {
     "id": "declasse-d7700",
@@ -1097,7 +1108,7 @@
     "notes": "The Declasse D7700 is a commercial truck with the look of the Chevrolet Kodiak. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-d7700",
-    "updated_at": "2026-12-03T11:33:53.360191Z"
+    "updated_at": "2026-12-04T07:59:31.144470Z"
   },
   {
     "id": "declasse-granger",
@@ -1108,7 +1119,7 @@
     "notes": "An SUV from Declasse, modelled on the Chevrolet Suburban. Returning from past games, it carries eight people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-granger",
-    "updated_at": "2026-12-03T11:30:50.895341Z"
+    "updated_at": "2026-12-04T07:56:16.479106Z"
   },
   {
     "id": "declasse-granger-3600lx",
@@ -1119,7 +1130,7 @@
     "notes": "The Declasse Granger 3600LX is an SUV with the look of the GMC Yukon. A series regular, it carries eight people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-granger-3600lx",
-    "updated_at": "2026-12-03T11:28:32.135128Z"
+    "updated_at": "2026-12-04T07:54:38.717152Z"
   },
   {
     "id": "declasse-granger-police",
@@ -1130,7 +1141,7 @@
     "notes": "The police version of the Declasse Granger, used by Leonida law enforcement. New to the series in GTA 6, it carries eight people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-granger-police",
-    "updated_at": "2026-12-03T11:29:50.378747Z"
+    "updated_at": "2026-12-04T07:56:17.596031Z"
   },
   {
     "id": "declasse-granger-taxi",
@@ -1141,7 +1152,7 @@
     "notes": "The taxi version of the Declasse Granger, working as a cab around Leonida. New to the series in GTA 6, it carries eight people and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-granger-taxi",
-    "updated_at": "2026-12-03T11:29:51.668722Z"
+    "updated_at": "2026-12-04T07:55:05.673479Z"
   },
   {
     "id": "declasse-impaler-20",
@@ -1152,7 +1163,7 @@
     "notes": "The Declasse Impaler '20 is a sedan with the look of the tenth-generation Chevrolet Impala. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-impaler-20",
-    "updated_at": "2026-12-03T11:31:56.388914Z"
+    "updated_at": "2026-12-04T07:58:07.437081Z"
   },
   {
     "id": "declasse-impaler-80",
@@ -1163,7 +1174,7 @@
     "notes": "The Declasse Impaler '80 is a 1980s muscle car with the look of the sixth-generation Chevrolet Impala. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-impaler-80",
-    "updated_at": "2026-12-03T11:26:09.861055Z"
+    "updated_at": "2026-12-04T07:53:04.799757Z"
   },
   {
     "id": "declasse-impaler-80-donk",
@@ -1174,7 +1185,7 @@
     "notes": "The Declasse Impaler '80 sitting high on oversized wheels, a donk build from Leonida's car culture rather than a stock family sedan.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-impaler-80-donk",
-    "updated_at": "2026-12-03T11:26:44.486353Z"
+    "updated_at": "2026-12-04T07:53:30.921036Z"
   },
   {
     "id": "declasse-impaler-sz-95",
@@ -1185,7 +1196,7 @@
     "notes": "The Declasse Impaler SZ '95 is a 1990s muscle car with the look of the 1994-1996 Chevrolet Impala SS. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-impaler-sz-95",
-    "updated_at": "2026-12-03T11:34:33.258811Z"
+    "updated_at": "2026-12-04T07:59:45.521030Z"
   },
   {
     "id": "declasse-mamba-gt",
@@ -1196,7 +1207,7 @@
     "notes": "The Declasse Mamba GT is a classic sports car with the look of the Shelby Daytona Coupe. First appearing in GTA 6, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-mamba-gt",
-    "updated_at": "2026-12-03T11:27:38.317697Z"
+    "updated_at": "2026-12-04T07:54:39.952625Z"
   },
   {
     "id": "declasse-moonbeam",
@@ -1207,7 +1218,7 @@
     "notes": "Declasse's Moonbeam is a muscle car styled after the 1985-1994 Chevrolet Astro/1985-1994 GMC Safari. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-moonbeam",
-    "updated_at": "2026-12-03T11:32:57.993585Z"
+    "updated_at": "2026-12-04T07:58:08.734083Z"
   },
   {
     "id": "declasse-parkland-71",
@@ -1218,7 +1229,7 @@
     "notes": "A big 1970s Declasse station wagon in the style of a Buick Estate, new to the series in GTA 6 and sold restored.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-parkland-71",
-    "updated_at": "2026-12-03T11:27:49.344185Z"
+    "updated_at": "2026-12-04T07:54:19.373196Z"
   },
   {
     "id": "declasse-picador-72",
@@ -1229,7 +1240,7 @@
     "notes": "Declasse's Picador '72 is a 1970s muscle car styled after the Chevrolet El Camino. Back from earlier GTA games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-picador-72",
-    "updated_at": "2026-12-03T11:29:52.998081Z"
+    "updated_at": "2026-12-04T07:56:18.765634Z"
   },
   {
     "id": "declasse-rancher-86",
@@ -1240,7 +1251,7 @@
     "notes": "The Declasse Rancher '86 is a 1980s off-roader with the look of the Chevy Suburban. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-rancher-86",
-    "updated_at": "2026-12-03T11:30:52.481899Z"
+    "updated_at": "2026-12-04T07:55:28.946783Z"
   },
   {
     "id": "declasse-sabre-turbo",
@@ -1251,7 +1262,7 @@
     "notes": "The Declasse Sabre Turbo is a muscle car with the look of the Chevrolet Chevelle. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-sabre-turbo",
-    "updated_at": "2026-12-03T11:31:57.767481Z"
+    "updated_at": "2026-12-04T07:57:02.346237Z"
   },
   {
     "id": "declasse-tornado",
@@ -1262,7 +1273,7 @@
     "notes": "The Declasse Tornado is a classic sports car with the look of the Chevrolet Bel Air. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-tornado",
-    "updated_at": "2026-12-03T11:31:59.248121Z"
+    "updated_at": "2026-12-04T07:56:20.040703Z"
   },
   {
     "id": "declasse-tulip-72",
@@ -1273,7 +1284,7 @@
     "notes": "The Declasse Tulip '72 is a 1970s muscle car with the look of the 1972 Chevelle Malibu. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-tulip-72",
-    "updated_at": "2026-12-03T11:27:21.870676Z"
+    "updated_at": "2026-12-04T07:54:24.944610Z"
   },
   {
     "id": "declasse-tulip-m-100-78",
@@ -1284,7 +1295,7 @@
     "notes": "A 1970s muscle car from Declasse, modelled on the fourth-generation Chevrolet Malibu. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-tulip-m-100-78",
-    "updated_at": "2026-12-03T11:33:54.951203Z"
+    "updated_at": "2026-12-04T07:59:46.652008Z"
   },
   {
     "id": "declasse-tulip-m-100-donk",
@@ -1295,7 +1306,7 @@
     "notes": "A Declasse Tulip M-100 lifted on giant rims, turning the late-1970s coupe into a showy donk you can spot on Leonida's streets.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-tulip-m-100-donk",
-    "updated_at": "2026-12-03T11:30:54.393388Z"
+    "updated_at": "2026-12-04T07:57:03.799241Z"
   },
   {
     "id": "declasse-vamos-74",
@@ -1306,7 +1317,7 @@
     "notes": "Declasse's Vamos '74 is a 1970s muscle car styled after the Chevrolet Nova. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-vamos-74",
-    "updated_at": "2026-12-03T11:27:50.886944Z"
+    "updated_at": "2026-12-04T07:53:54.661298Z"
   },
   {
     "id": "declasse-vigero-zx-convertible",
@@ -1317,7 +1328,7 @@
     "notes": "Declasse's Vigero ZX Convertible is a muscle car with a soft top styled after the Chevrolet Camaro Gen VI. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-vigero-zx-convertible",
-    "updated_at": "2026-12-03T11:28:33.616005Z"
+    "updated_at": "2026-12-04T07:55:07.071717Z"
   },
   {
     "id": "declasse-walton-81",
@@ -1328,7 +1339,7 @@
     "notes": "The Declasse Walton '81 is a 1980s off-roader with the look of the 1991-1993 Chevrolet S-10. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-walton-81",
-    "updated_at": "2026-12-03T11:32:59.336482Z"
+    "updated_at": "2026-12-04T07:59:47.922374Z"
   },
   {
     "id": "declasse-yosemite-1500",
@@ -1339,7 +1350,7 @@
     "notes": "Declasse's Yosemite 1500 is an off-roader styled after the Chevrolet Silverado (1st Gen). Back from earlier GTA games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-yosemite-1500",
-    "updated_at": "2026-12-03T11:30:55.750423Z"
+    "updated_at": "2026-12-04T07:57:04.989220Z"
   },
   {
     "id": "declasse-yosemite-67",
@@ -1350,7 +1361,7 @@
     "notes": "A late-1960s Declasse muscle car in GTA 6, cheap to register and free of any tracker when you find one on the street.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/declasse-yosemite-67",
-    "updated_at": "2026-12-03T11:28:34.968907Z"
+    "updated_at": "2026-12-04T07:55:08.423106Z"
   },
   {
     "id": "dingus",
@@ -1361,7 +1372,7 @@
     "notes": "The Dingus is a boat with the look of the Highfield Sport 900. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dingus",
-    "updated_at": "2026-12-03T11:32:00.760083Z"
+    "updated_at": "2026-12-04T07:58:50.732071Z"
   },
   {
     "id": "dingus-como",
@@ -1372,7 +1383,7 @@
     "notes": "The Dingus Como is a boat with the look of the Rigid-hulled inflatable boat. A series regular, it carries two people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dingus-como",
-    "updated_at": "2026-12-03T11:35:05.119051Z"
+    "updated_at": "2026-12-04T08:00:22.916216Z"
   },
   {
     "id": "dinka-b3000-excavator",
@@ -1383,7 +1394,7 @@
     "notes": "The Dinka B3000 Excavator is a 1980s industrial vehicle with the look of the Liebherr R954B HD-S. GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-b3000-excavator",
-    "updated_at": "2026-12-03T11:35:06.540587Z"
+    "updated_at": "2026-12-04T08:00:24.161725Z"
   },
   {
     "id": "dinka-blista-85",
@@ -1394,7 +1405,7 @@
     "notes": "Dinka's Blista '85 is a 1980s sports car styled after the Honda CRX 1st Gen. Back from earlier GTA games, it seats two and uses front-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-blista-85",
-    "updated_at": "2026-12-03T11:33:33.516207Z"
+    "updated_at": "2026-12-04T07:59:49.296507Z"
   },
   {
     "id": "dinka-chavos-xs",
@@ -1405,7 +1416,7 @@
     "notes": "A sedan from Dinka, modelled on the tenth-generation Honda Accord. A newcomer in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-chavos-xs",
-    "updated_at": "2026-12-03T11:29:08.210240Z"
+    "updated_at": "2026-12-04T07:55:30.143873Z"
   },
   {
     "id": "dinka-double-t",
@@ -1416,7 +1427,7 @@
     "notes": "A motorbike from Dinka, modelled on the Honda CBR. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-double-t",
-    "updated_at": "2026-12-03T11:32:02.222069Z"
+    "updated_at": "2026-12-04T07:58:51.881383Z"
   },
   {
     "id": "dinka-enduro",
@@ -1427,7 +1438,7 @@
     "notes": "A motorbike from Dinka, modelled on the Honda XL350. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-enduro",
-    "updated_at": "2026-12-03T11:29:54.607799Z"
+    "updated_at": "2026-12-04T07:58:10.085595Z"
   },
   {
     "id": "dinka-marquis",
@@ -1438,7 +1449,7 @@
     "notes": "A boat from Dinka, modelled on the Adjutor Yachts. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-marquis",
-    "updated_at": "2026-12-03T11:34:16.646449Z"
+    "updated_at": "2026-12-04T07:59:32.494097Z"
   },
   {
     "id": "dinka-sugoi",
@@ -1449,7 +1460,7 @@
     "notes": "The Dinka Sugoi is a sports car with the look of the Honda Civic Type R FK8. A series regular, it seats four and uses front-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-sugoi",
-    "updated_at": "2026-12-03T11:28:15.311883Z"
+    "updated_at": "2026-12-04T07:55:09.606234Z"
   },
   {
     "id": "dinka-verus",
@@ -1460,7 +1471,7 @@
     "notes": "The Dinka Verus is an off-roader with the look of the Polaris Sportsman MV850. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-verus",
-    "updated_at": "2026-12-03T11:30:57.173049Z"
+    "updated_at": "2026-12-04T07:56:21.442651Z"
   },
   {
     "id": "dinka-verus-lifeguard",
@@ -1471,7 +1482,7 @@
     "notes": "A Dinka Verus quad bike fitted out for beach lifeguards, spotted in Rockstar's screenshots. It shares its frame with the standard Verus.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dinka-verus-lifeguard",
-    "updated_at": "2026-12-03T11:30:58.717169Z"
+    "updated_at": "2026-12-04T07:58:11.224060Z"
   },
   {
     "id": "dock-trailer",
@@ -1482,7 +1493,7 @@
     "notes": "A heavy trailer that carries shipping containers between the docks and the road network, back from earlier games.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dock-trailer",
-    "updated_at": "2026-12-03T11:33:34.739621Z"
+    "updated_at": "2026-12-04T07:58:52.984010Z"
   },
   {
     "id": "dundreary-arcturus-93",
@@ -1493,7 +1504,7 @@
     "notes": "A 1990s coupe from Dundreary, modelled on the 1993-1996 Lincoln Mark VIII. A newcomer in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dundreary-arcturus-93",
-    "updated_at": "2026-12-03T11:27:23.346291Z"
+    "updated_at": "2026-12-04T07:53:47.633947Z"
   },
   {
     "id": "dundreary-chino-65",
@@ -1504,7 +1515,7 @@
     "notes": "A 1960s muscle car from Dundreary, modelled on the 1965 Lincoln Continental. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dundreary-chino-65",
-    "updated_at": "2026-12-03T11:28:36.326734Z"
+    "updated_at": "2026-12-04T07:55:11.060980Z"
   },
   {
     "id": "dundreary-landstalker-xl",
@@ -1515,7 +1526,7 @@
     "notes": "The Dundreary Landstalker XL is an SUV with the look of the fourth-generation Lincoln Navigator. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dundreary-landstalker-xl",
-    "updated_at": "2026-12-03T11:28:37.669516Z"
+    "updated_at": "2026-12-04T07:54:41.363900Z"
   },
   {
     "id": "dundreary-police-landstalker-xl",
@@ -1526,7 +1537,7 @@
     "notes": "The police version of the Dundreary Landstalker XL, used by Leonida law enforcement. First appearing in GTA 6, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dundreary-police-landstalker-xl",
-    "updated_at": "2026-12-03T11:29:09.702829Z"
+    "updated_at": "2026-12-04T07:57:06.161162Z"
   },
   {
     "id": "dundreary-regina",
@@ -1537,7 +1548,7 @@
     "notes": "A sedan from Dundreary, modelled on the Chevy Caprice wagon. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/dundreary-regina",
-    "updated_at": "2026-12-03T11:32:03.930589Z"
+    "updated_at": "2026-12-04T07:57:06.950626Z"
   },
   {
     "id": "emperor-sultan",
@@ -1548,7 +1559,7 @@
     "notes": "A sports car from Emperor, modelled on the Lexus IS. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/emperor-sultan",
-    "updated_at": "2026-12-03T11:26:40.957778Z"
+    "updated_at": "2026-12-04T07:53:23.692774Z"
   },
   {
     "id": "emperor-vectre",
@@ -1559,7 +1570,7 @@
     "notes": "The Emperor Vectre is a sports car with the look of the Lexus RC F. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/emperor-vectre",
-    "updated_at": "2026-12-03T11:29:55.936715Z"
+    "updated_at": "2026-12-04T07:55:31.320060Z"
   },
   {
     "id": "endurex-race-bike",
@@ -1570,7 +1581,7 @@
     "notes": "The Endurex Race Bike is a bicycle with the look of the Pinarello Dogma. A series regular, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/endurex-race-bike",
-    "updated_at": "2026-12-03T11:29:57.359082Z"
+    "updated_at": "2026-12-04T07:55:32.449976Z"
   },
   {
     "id": "fathom-fr36",
@@ -1581,7 +1592,7 @@
     "notes": "Fathom's FR36 is a coupe styled after the Infiniti G35 (V35). Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/fathom-fr36",
-    "updated_at": "2026-12-03T11:29:58.955384Z"
+    "updated_at": "2026-12-04T07:56:22.803242Z"
   },
   {
     "id": "flatbed-trailer",
@@ -1592,7 +1603,7 @@
     "notes": "An open flatbed trailer for loads that won't fit in a box, back from earlier games and seen in Trailer 2.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/flatbed-trailer",
-    "updated_at": "2026-12-03T11:27:24.604107Z"
+    "updated_at": "2026-12-04T07:53:55.791931Z"
   },
   {
     "id": "freight-trailer",
@@ -1603,7 +1614,7 @@
     "notes": "A long freight trailer pulled by semi trucks on Leonida's highways, returning from earlier games.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/freight-trailer",
-    "updated_at": "2026-12-03T11:30:59.969814Z"
+    "updated_at": "2026-12-04T07:57:08.063284Z"
   },
   {
     "id": "freight-train",
@@ -1614,7 +1625,7 @@
     "notes": "The Freight Train is a service vehicle with the look of the EMD GP38-2. Returning from past games, it uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/freight-train",
-    "updated_at": "2026-12-03T11:26:33.209737Z"
+    "updated_at": "2026-12-04T07:53:29.350885Z"
   },
   {
     "id": "freight-train-tanker-car",
@@ -1625,7 +1636,7 @@
     "notes": "A tanker wagon that runs as part of the freight trains crossing Leonida, returning from earlier games.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/freight-train-tanker-car",
-    "updated_at": "2026-12-03T11:32:05.337784Z"
+    "updated_at": "2026-12-04T07:57:09.199826Z"
   },
   {
     "id": "gallivanter-baller-ii",
@@ -1636,7 +1647,7 @@
     "notes": "Gallivanter's Baller II is an SUV styled after the Range Rover Evoque/Range Rover Sport. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/gallivanter-baller-ii",
-    "updated_at": "2026-12-03T11:30:00.421670Z"
+    "updated_at": "2026-12-04T07:55:33.597342Z"
   },
   {
     "id": "gallivanter-baller-st-d",
@@ -1647,7 +1658,7 @@
     "notes": "Gallivanter's Baller ST-D is an SUV styled after the fifth-generation Range Rover (L460). Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/gallivanter-baller-st-d",
-    "updated_at": "2026-12-03T11:27:39.734028Z"
+    "updated_at": "2026-12-04T07:53:56.929683Z"
   },
   {
     "id": "grotti-bestia-gts",
@@ -1658,7 +1669,7 @@
     "notes": "Grotti's Bestia GTS is a sports car styled after the Ferrari FF. Back from earlier GTA games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/grotti-bestia-gts",
-    "updated_at": "2026-12-03T11:29:11.150946Z"
+    "updated_at": "2026-12-04T07:55:12.141606Z"
   },
   {
     "id": "grotti-carbonizzare",
@@ -1669,7 +1680,7 @@
     "notes": "Grotti's Carbonizzare is a sports car styled after the Aston Martin V12 Zagato. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/grotti-carbonizzare",
-    "updated_at": "2026-12-03T11:29:12.356811Z"
+    "updated_at": "2026-12-04T07:57:10.284480Z"
   },
   {
     "id": "grotti-itali-gto",
@@ -1680,7 +1691,7 @@
     "notes": "The Grotti Itali GTO is a sports car with the look of the Ferrari 812 Superfast. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/grotti-itali-gto",
-    "updated_at": "2026-12-03T11:28:39.090471Z"
+    "updated_at": "2026-12-04T07:55:34.801758Z"
   },
   {
     "id": "grotti-itali-rsx",
@@ -1691,7 +1702,7 @@
     "notes": "Grotti's Itali RSX is a sports car styled after the Ferrari SF90 Stradale. Back from earlier GTA games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/grotti-itali-rsx",
-    "updated_at": "2026-12-03T11:29:13.645216Z"
+    "updated_at": "2026-12-04T07:55:13.525296Z"
   },
   {
     "id": "hauners-apc",
@@ -1702,7 +1713,7 @@
     "notes": "Hauners' armoured personnel carrier, one of GTA 6's military vehicles. It comes with a military-grade tracker, so taking one will not go unnoticed.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hauners-apc",
-    "updated_at": "2026-12-03T11:31:01.562783Z"
+    "updated_at": "2026-12-04T07:57:12.672907Z"
   },
   {
     "id": "hauners-rhino-tank",
@@ -1713,7 +1724,7 @@
     "notes": "Hauners' Rhino Tank is a military vehicle styled after the M1 Abrams. Back from earlier GTA games, it is a single-seater and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hauners-rhino-tank",
-    "updated_at": "2026-12-03T11:30:02.343456Z"
+    "updated_at": "2026-12-04T07:56:24.173237Z"
   },
   {
     "id": "hvy-airtug",
@@ -1724,7 +1735,7 @@
     "notes": "HVY's Airtug is a 1990s electric utility vehicle styled after the Clark CT30. Back from earlier GTA games, it seats two and uses front-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hvy-airtug",
-    "updated_at": "2026-12-03T11:33:00.667233Z"
+    "updated_at": "2026-12-04T07:59:12.865799Z"
   },
   {
     "id": "hvy-bulldozer",
@@ -1735,7 +1746,7 @@
     "notes": "An industrial vehicle from HVY, modelled on the Caterpillar 963D. Returning from past games, it is a single-seater and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hvy-bulldozer",
-    "updated_at": "2026-12-03T11:32:06.652873Z"
+    "updated_at": "2026-12-04T07:58:12.528626Z"
   },
   {
     "id": "hvy-lifta",
@@ -1746,7 +1757,7 @@
     "notes": "HVY's Lifta is a utility vehicle styled after the Yale Forklift truck model (Yale GLP060VX). Back from earlier GTA games, it is a single-seater and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hvy-lifta",
-    "updated_at": "2026-12-03T11:32:07.962191Z"
+    "updated_at": "2026-12-04T07:57:11.371738Z"
   },
   {
     "id": "hvy-mixer",
@@ -1757,7 +1768,7 @@
     "notes": "The HVY Mixer is an industrial vehicle with the look of the Kenworth T800. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hvy-mixer",
-    "updated_at": "2026-12-03T11:33:02.095699Z"
+    "updated_at": "2026-12-04T07:58:54.246792Z"
   },
   {
     "id": "hvy-ripley",
@@ -1768,7 +1779,7 @@
     "notes": "The HVY Ripley airport tug for moving aircraft and baggage around the apron, back from earlier games and seen in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/hvy-ripley",
-    "updated_at": "2026-12-03T11:33:03.845815Z"
+    "updated_at": "2026-12-04T07:59:13.956889Z"
   },
   {
     "id": "imponte-df8-90",
@@ -1779,7 +1790,7 @@
     "notes": "Imponte's DF8-90 is a sedan styled after the Pontiac G6. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/imponte-df8-90",
-    "updated_at": "2026-12-03T11:30:03.863068Z"
+    "updated_at": "2026-12-04T07:55:36.428058Z"
   },
   {
     "id": "imponte-phoenix-77",
@@ -1790,7 +1801,7 @@
     "notes": "The Imponte Phoenix '77 is a 1970s muscle car with the look of the Chevy Camaro. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/imponte-phoenix-77",
-    "updated_at": "2026-12-03T11:27:08.747854Z"
+    "updated_at": "2026-12-04T07:53:58.228850Z"
   },
   {
     "id": "imponte-ruiner-82",
@@ -1801,7 +1812,7 @@
     "notes": "A 1980s muscle car from Imponte, modelled on the Pontiac Trans Am/Chevrolet Camaro. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/imponte-ruiner-82",
-    "updated_at": "2026-12-03T11:27:52.235455Z"
+    "updated_at": "2026-12-04T07:54:20.477105Z"
   },
   {
     "id": "interstate-ambulance",
@@ -1812,7 +1823,7 @@
     "notes": "The ambulance version of the Declasse Burrito '98, answering medical calls. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/interstate-ambulance",
-    "updated_at": "2026-12-03T11:34:34.581715Z"
+    "updated_at": "2026-12-04T08:00:25.537931Z"
   },
   {
     "id": "interstate-benson-97",
@@ -1823,7 +1834,7 @@
     "notes": "Interstate's Benson '97 is a 1990s commercial truck styled after the International 4700 Delivery Truck Chassis. Back from earlier GTA games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/interstate-benson-97",
-    "updated_at": "2026-12-03T11:30:05.409809Z"
+    "updated_at": "2026-12-04T07:57:13.800970Z"
   },
   {
     "id": "interstate-stockade-99",
@@ -1834,7 +1845,7 @@
     "notes": "The Interstate Stockade '99 is a 1990s commercial truck with the look of the International 4700 Series. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/interstate-stockade-99",
-    "updated_at": "2026-12-03T11:34:53.133183Z"
+    "updated_at": "2026-12-04T08:00:10.911341Z"
   },
   {
     "id": "interstate-yankee-80",
@@ -1845,7 +1856,7 @@
     "notes": "A restored 1980s Interstate commercial truck in GTA 6. Examples found on the street have no tracker fitted, so taking one draws less heat.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/interstate-yankee-80",
-    "updated_at": "2026-12-03T11:33:56.496605Z"
+    "updated_at": "2026-12-04T07:59:33.816945Z"
   },
   {
     "id": "invetero-coquette",
@@ -1856,7 +1867,7 @@
     "notes": "A sports car from Invetero, modelled on the Corvette C7. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/invetero-coquette",
-    "updated_at": "2026-12-03T11:31:03.260647Z"
+    "updated_at": "2026-12-04T07:56:25.487973Z"
   },
   {
     "id": "invetero-coquette-64",
@@ -1867,7 +1878,7 @@
     "notes": "A 1960s classic sports car from Invetero, modelled on the Chevrolet Corvette C2. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/invetero-coquette-64",
-    "updated_at": "2026-12-03T11:26:11.310952Z"
+    "updated_at": "2026-12-04T07:53:08.232179Z"
   },
   {
     "id": "invetero-coquette-d10",
@@ -1878,7 +1889,7 @@
     "notes": "The Invetero Coquette D10 is a sports car with the look of the Chevrolet Corvette C8. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/invetero-coquette-d10",
-    "updated_at": "2026-12-03T11:28:16.749824Z"
+    "updated_at": "2026-12-04T07:55:37.640602Z"
   },
   {
     "id": "jacksheepe-fieldmaster-99",
@@ -1889,7 +1900,7 @@
     "notes": "Jacksheepe's Fieldmaster '99 is a 1990s utility vehicle styled after the John Deere 7810. Back from earlier GTA games, it is a single-seater and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/jacksheepe-fieldmaster-99",
-    "updated_at": "2026-12-03T11:32:09.377715Z"
+    "updated_at": "2026-12-04T07:58:13.802360Z"
   },
   {
     "id": "jet",
@@ -1900,7 +1911,7 @@
     "notes": "The Jet is a plane with the look of the Boeing 747-400. Back from earlier GTA games, it carries two people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/jet",
-    "updated_at": "2026-12-03T11:34:18.060691Z"
+    "updated_at": "2026-12-04T07:59:15.243704Z"
   },
   {
     "id": "jobuilt-flatbed",
@@ -1911,7 +1922,7 @@
     "notes": "An industrial vehicle from JoBuilt. Returning from past games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/jobuilt-flatbed",
-    "updated_at": "2026-12-03T11:30:06.981190Z"
+    "updated_at": "2026-12-04T07:56:26.545883Z"
   },
   {
     "id": "jobuilt-phantom",
@@ -1922,7 +1933,7 @@
     "notes": "The JoBuilt Phantom is a commercial truck with the look of the Peterbilt 359 EXHD. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/jobuilt-phantom",
-    "updated_at": "2026-12-03T11:31:04.681705Z"
+    "updated_at": "2026-12-04T07:58:14.852619Z"
   },
   {
     "id": "jobuilt-phantom-custom-81",
@@ -1933,7 +1944,7 @@
     "notes": "A reworked take on the JoBuilt Phantom, built as a 1980s commercial truck. A series regular, it seats five and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/jobuilt-phantom-custom-81",
-    "updated_at": "2026-12-03T11:32:10.799070Z"
+    "updated_at": "2026-12-04T07:58:16.148437Z"
   },
   {
     "id": "jobuilt-rubble",
@@ -1944,7 +1955,7 @@
     "notes": "A vehicle seen in official GTA VI footage.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/jobuilt-rubble",
-    "updated_at": "2026-12-03T11:33:36.260183Z"
+    "updated_at": "2026-12-04T07:59:16.559235Z"
   },
   {
     "id": "karin-allander",
@@ -1955,7 +1966,7 @@
     "notes": "Karin's Allander is a modern SUV styled after the fifth-generation Toyota RAV4. New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-allander",
-    "updated_at": "2026-12-03T11:26:49.103510Z"
+    "updated_at": "2026-12-04T07:53:38.088357Z"
   },
   {
     "id": "karin-allander-taxi",
@@ -1966,7 +1977,7 @@
     "notes": "The Karin Allander compact SUV in taxi colours, ferrying fares around Leonida. Like the regular Allander, it is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-allander-taxi",
-    "updated_at": "2026-12-03T11:29:14.994456Z"
+    "updated_at": "2026-12-04T07:55:38.877847Z"
   },
   {
     "id": "karin-asterope-gz",
@@ -1977,7 +1988,7 @@
     "notes": "A sedan from Karin, modelled on the Toyota Camry (XV30). Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-asterope-gz",
-    "updated_at": "2026-12-03T11:29:16.649488Z"
+    "updated_at": "2026-12-04T07:56:27.768085Z"
   },
   {
     "id": "karin-contender",
@@ -1988,7 +1999,7 @@
     "notes": "Karin's Contender is an SUV. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-contender",
-    "updated_at": "2026-12-03T11:26:12.862025Z"
+    "updated_at": "2026-12-04T07:53:07.045862Z"
   },
   {
     "id": "karin-feroci-98",
@@ -1999,7 +2010,7 @@
     "notes": "Karin's Feroci '98 is a 1990s sedan styled after the first-generation Lexus GS 300. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-feroci-98",
-    "updated_at": "2026-12-03T11:26:58.810025Z"
+    "updated_at": "2026-12-04T07:53:34.383942Z"
   },
   {
     "id": "karin-futo-85",
@@ -2010,7 +2021,7 @@
     "notes": "The Karin Futo '85 is a 1980s sports car with the look of the Toyota AE86 Levin. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-futo-85",
-    "updated_at": "2026-12-03T11:30:08.565702Z"
+    "updated_at": "2026-12-04T07:56:28.890384Z"
   },
   {
     "id": "karin-intruder",
@@ -2021,7 +2032,7 @@
     "notes": "A sedan from Karin, modelled on the Infiniti Q45/I30. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-intruder",
-    "updated_at": "2026-12-03T11:31:05.975363Z"
+    "updated_at": "2026-12-04T07:57:14.990393Z"
   },
   {
     "id": "karin-rebel-84",
@@ -2032,7 +2043,7 @@
     "notes": "The Karin Rebel '84 is a 1980s off-roader with the look of the Toyota Hilux. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-rebel-84",
-    "updated_at": "2026-12-03T11:26:50.513415Z"
+    "updated_at": "2026-12-04T07:53:42.099241Z"
   },
   {
     "id": "karin-vivanite",
@@ -2043,7 +2054,7 @@
     "notes": "An SUV from Karin, modelled on the fourth-generation Toyota Sienna (XL40). Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/karin-vivanite",
-    "updated_at": "2026-12-03T11:31:07.172875Z"
+    "updated_at": "2026-12-04T07:57:15.772467Z"
   },
   {
     "id": "lampadati-novak",
@@ -2054,7 +2065,7 @@
     "notes": "An SUV, spotted in Rockstar's screenshots.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lampadati-novak",
-    "updated_at": "2026-12-03T11:27:26.062190Z"
+    "updated_at": "2026-12-04T07:53:59.294501Z"
   },
   {
     "id": "lapwing-duster-300-h",
@@ -2065,7 +2076,7 @@
     "notes": "A Lapwing light plane listed alongside the classic Duster crop duster. Its stats and how to get it have not been pinned down yet.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lapwing-duster-300-h",
-    "updated_at": "2026-12-03T11:34:35.831035Z"
+    "updated_at": "2026-12-04T07:59:50.635023Z"
   },
   {
     "id": "lapwing-mallard",
@@ -2076,7 +2087,7 @@
     "notes": "Lapwing's Mallard is a plane styled after the Extra EA-300. Back from earlier GTA games, it carries one person.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lapwing-mallard",
-    "updated_at": "2026-12-03T11:33:06.692963Z"
+    "updated_at": "2026-12-04T07:58:17.447480Z"
   },
   {
     "id": "lapwing-mammatus",
@@ -2087,7 +2098,7 @@
     "notes": "A plane from Lapwing, modelled on the Cessna 172 Skyhawk. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lapwing-mammatus",
-    "updated_at": "2026-12-03T11:34:54.466200Z"
+    "updated_at": "2026-12-04T08:00:12.284763Z"
   },
   {
     "id": "lapwing-nimbus",
@@ -2098,7 +2109,7 @@
     "notes": "The Lapwing Nimbus is a plane with the look of the Cessna Citation X. A series regular, it carries eight people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lapwing-nimbus",
-    "updated_at": "2026-12-03T11:34:55.796762Z"
+    "updated_at": "2026-12-04T08:00:13.534053Z"
   },
   {
     "id": "lcc-avarus",
@@ -2109,7 +2120,7 @@
     "notes": "The LCC Avarus is a motorbike with the look of the Generica mostly-naked chopper. A series regular, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lcc-avarus",
-    "updated_at": "2026-12-03T11:33:05.321037Z"
+    "updated_at": "2026-12-04T07:58:55.574276Z"
   },
   {
     "id": "lombike",
@@ -2120,7 +2131,7 @@
     "notes": "The Lombike is an electric bicycle with the look of the CitiBike Miami E-Bikes. First appearing in GTA 6, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lombike",
-    "updated_at": "2026-12-03T11:34:37.322043Z"
+    "updated_at": "2026-12-04T07:59:51.425856Z"
   },
   {
     "id": "lure-predator-l20s",
@@ -2131,7 +2142,7 @@
     "notes": "A Lure Predator boat that makes its series debut in GTA 6, joining the maker's L35P on Leonida's coastal waters. Few other details about it are known so far.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lure-predator-l20s",
-    "updated_at": "2026-12-03T11:33:08.218213Z"
+    "updated_at": "2026-12-04T07:58:56.721305Z"
   },
   {
     "id": "lure-predator-l35p",
@@ -2142,7 +2153,7 @@
     "notes": "Lure Predator's L35P is a boat styled after the Contender 24S. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lure-predator-l35p",
-    "updated_at": "2026-12-03T11:33:58.144957Z"
+    "updated_at": "2026-12-04T07:59:17.750947Z"
   },
   {
     "id": "lure-predator-l35p-police-boat",
@@ -2153,7 +2164,7 @@
     "notes": "The police version of the Lure Predator L35P, a boat used by Leonida law enforcement. GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/lure-predator-l35p-police-boat",
-    "updated_at": "2026-12-03T11:33:59.389788Z"
+    "updated_at": "2026-12-04T07:59:18.806466Z"
   },
   {
     "id": "maibatsu-caddy-82",
@@ -2164,7 +2175,7 @@
     "notes": "A 1980s electric utility vehicle from Maibatsu, modelled on the Club Car Precedent golf cart. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-caddy-82",
-    "updated_at": "2026-12-03T11:34:57.239139Z"
+    "updated_at": "2026-12-04T08:00:26.735078Z"
   },
   {
     "id": "maibatsu-iota",
@@ -2175,7 +2186,7 @@
     "notes": "The Maibatsu Iota is a commercial truck with the look of the Isuzu Elf 250. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-iota",
-    "updated_at": "2026-12-03T11:34:58.441897Z"
+    "updated_at": "2026-12-04T08:00:14.325494Z"
   },
   {
     "id": "maibatsu-manchez",
@@ -2186,7 +2197,7 @@
     "notes": "A motorbike from Maibatsu, modelled on the 500cc KTM. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-manchez",
-    "updated_at": "2026-12-03T11:32:12.149312Z"
+    "updated_at": "2026-12-04T07:57:16.819133Z"
   },
   {
     "id": "maibatsu-mule",
@@ -2197,7 +2208,7 @@
     "notes": "A commercial truck from Maibatsu, modelled on the Mitsubishi Fuso Canter (7th gen). Returning from past games, it seats six and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-mule",
-    "updated_at": "2026-12-03T11:32:13.490645Z"
+    "updated_at": "2026-12-04T07:57:17.896496Z"
   },
   {
     "id": "maibatsu-penumbra",
@@ -2208,7 +2219,7 @@
     "notes": "A sports car from Maibatsu, modelled on the Mitsubishi Eclipse. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-penumbra",
-    "updated_at": "2026-12-03T11:32:14.820080Z"
+    "updated_at": "2026-12-04T07:58:20.843403Z"
   },
   {
     "id": "maibatsu-penumbra-ff-97",
@@ -2219,7 +2230,7 @@
     "notes": "A 1990s sports car from Maibatsu, modelled on the second-generation Mitsubishi Eclipse. Returning from past games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-penumbra-ff-97",
-    "updated_at": "2026-12-03T11:26:30.300049Z"
+    "updated_at": "2026-12-04T07:53:24.993207Z"
   },
   {
     "id": "maibatsu-sanchez",
@@ -2230,7 +2241,7 @@
     "notes": "A motorbike from Maibatsu, modelled on the 2006-2009 Yamaha YZ450F. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/maibatsu-sanchez",
-    "updated_at": "2026-12-03T11:31:09.966255Z"
+    "updated_at": "2026-12-04T07:56:29.678000Z"
   },
   {
     "id": "mammoth-dodo",
@@ -2241,7 +2252,7 @@
     "notes": "A plane from Mammoth, modelled on the De Havilland Canada DHC-2 Beaver. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mammoth-dodo",
-    "updated_at": "2026-12-03T11:31:11.437533Z"
+    "updated_at": "2026-12-04T07:57:19.211956Z"
   },
   {
     "id": "mammoth-patriot-92",
@@ -2252,7 +2263,7 @@
     "notes": "The Mammoth Patriot '92 is an off-roader with the look of the Hummer H1 SUV. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mammoth-patriot-92",
-    "updated_at": "2026-12-03T11:28:40.679668Z"
+    "updated_at": "2026-12-04T07:56:30.858143Z"
   },
   {
     "id": "mammoth-streamer216",
@@ -2263,7 +2274,7 @@
     "notes": "The Mammoth Streamer216 is a plane with the look of the de Havilland Canada DHC-6 Twin Otter. A series regular, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mammoth-streamer216",
-    "updated_at": "2026-12-03T11:34:00.829112Z"
+    "updated_at": "2026-12-04T07:59:21.216417Z"
   },
   {
     "id": "mer-can-blast",
@@ -2274,7 +2285,7 @@
     "notes": "Mer-Can's Blast is an off-roader styled after the Polaris Ranger. New to the series in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mer-can-blast",
-    "updated_at": "2026-12-03T11:32:16.055194Z"
+    "updated_at": "2026-12-04T07:57:20.291568Z"
   },
   {
     "id": "mer-can-outlaw",
@@ -2285,7 +2296,7 @@
     "notes": "The Mer-Can Outlaw is an off-roader with the look of the Can-Am Maverick X3 Turbo. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mer-can-outlaw",
-    "updated_at": "2026-12-03T11:26:43.170866Z"
+    "updated_at": "2026-12-04T07:53:30.131988Z"
   },
   {
     "id": "mtl-dump",
@@ -2296,7 +2307,7 @@
     "notes": "MTL's Dump is a heavy industrial truck in GTA 6's line-up. Its stats, price and where to find one have not been confirmed yet.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mtl-dump",
-    "updated_at": "2026-12-03T11:31:08.663302Z"
+    "updated_at": "2026-12-04T07:58:18.666277Z"
   },
   {
     "id": "mtl-packer",
@@ -2307,7 +2318,7 @@
     "notes": "MTL's Packer is a commercial truck styled after the 1994 International 9000/9200. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mtl-packer",
-    "updated_at": "2026-12-03T11:33:09.750217Z"
+    "updated_at": "2026-12-04T07:58:19.768660Z"
   },
   {
     "id": "mtl-pumper",
@@ -2318,7 +2329,7 @@
     "notes": "An emergency vehicle used by firefighters, modelled on the 2012 Pierce Arrow XT rescue pumper. A series regular, it carries eight people and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mtl-pumper",
-    "updated_at": "2026-12-03T11:28:18.297895Z"
+    "updated_at": "2026-12-04T07:55:39.658101Z"
   },
   {
     "id": "mtl-wastelander",
@@ -2329,7 +2340,7 @@
     "notes": "A service vehicle from MTL. Returning from past games, it seats six and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/mtl-wastelander",
-    "updated_at": "2026-12-03T11:33:37.818080Z"
+    "updated_at": "2026-12-04T07:59:19.913024Z"
   },
   {
     "id": "nagasaki-blazer",
@@ -2340,7 +2351,7 @@
     "notes": "An off-roader from Nagasaki, modelled on the Yamaha YFZ450. Returning from past games, it is a single-seater and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/nagasaki-blazer",
-    "updated_at": "2026-12-03T11:33:11.129934Z"
+    "updated_at": "2026-12-04T07:58:57.882100Z"
   },
   {
     "id": "nagasaki-buzzard",
@@ -2351,7 +2362,7 @@
     "notes": "The civilian Nagasaki Buzzard light helicopter, now fitted with a side-mounted gun, seen in An Extended Look and the launch trailer.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/nagasaki-buzzard",
-    "updated_at": "2026-12-03T11:34:38.978890Z"
+    "updated_at": "2026-12-04T07:59:52.208277Z"
   },
   {
     "id": "nagasaki-carbon-rs",
@@ -2362,7 +2373,7 @@
     "notes": "A motorbike from Nagasaki, modelled on the Ducati 1199. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/nagasaki-carbon-rs",
-    "updated_at": "2026-12-03T11:32:17.600344Z"
+    "updated_at": "2026-12-04T07:57:21.624941Z"
   },
   {
     "id": "nagasaki-nimbe",
@@ -2373,7 +2384,7 @@
     "notes": "A scooter from Nagasaki, modelled on the Yamaha BWs 125. A newcomer in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/nagasaki-nimbe",
-    "updated_at": "2026-12-03T11:34:40.539969Z"
+    "updated_at": "2026-12-04T07:59:53.350382Z"
   },
   {
     "id": "nagasaki-tao",
@@ -2384,7 +2395,7 @@
     "notes": "Nagasaki's Tao is a boat styled after the Crownline 275 SS. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/nagasaki-tao",
-    "updated_at": "2026-12-03T11:34:42.217271Z"
+    "updated_at": "2026-12-04T08:00:15.753451Z"
   },
   {
     "id": "obey-8f-drafter",
@@ -2395,7 +2406,7 @@
     "notes": "The Obey 8F Drafter is a modern sports car with the look of the 2018 Audi RS5 Coupe. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/obey-8f-drafter",
-    "updated_at": "2026-12-03T11:28:19.621486Z"
+    "updated_at": "2026-12-04T07:54:42.536577Z"
   },
   {
     "id": "obey-animus",
@@ -2406,7 +2417,7 @@
     "notes": "The Obey Animus is a sedan with the look of the second-generation Audi A7. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/obey-animus",
-    "updated_at": "2026-12-03T11:26:18.132453Z"
+    "updated_at": "2026-12-04T07:53:11.822174Z"
   },
   {
     "id": "obey-omnis-e-gt",
@@ -2417,7 +2428,7 @@
     "notes": "Obey's Omnis e-GT is a sports car styled after the Audi e-Tron GT. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/obey-omnis-e-gt",
-    "updated_at": "2026-12-03T11:27:01.715954Z"
+    "updated_at": "2026-12-04T07:53:39.745812Z"
   },
   {
     "id": "obey-tailgater",
@@ -2428,7 +2439,7 @@
     "notes": "A sedan from Obey, modelled on the Audi A6. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/obey-tailgater",
-    "updated_at": "2026-12-03T11:30:09.971156Z"
+    "updated_at": "2026-12-04T07:56:31.985501Z"
   },
   {
     "id": "obey-tailgater-s",
@@ -2439,7 +2450,7 @@
     "notes": "Obey's Tailgater S is a sedan styled after the Audi RS3 Sedan. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/obey-tailgater-s",
-    "updated_at": "2026-12-03T11:27:53.728124Z"
+    "updated_at": "2026-12-04T07:54:09.710444Z"
   },
   {
     "id": "ocelot-jugular",
@@ -2450,7 +2461,7 @@
     "notes": "Ocelot's Jugular is a sports car styled after the Jaguar XE SV Project 8. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ocelot-jugular",
-    "updated_at": "2026-12-03T11:27:41.061657Z"
+    "updated_at": "2026-12-04T07:54:43.746938Z"
   },
   {
     "id": "ocelot-locust",
@@ -2461,7 +2472,7 @@
     "notes": "A sports car from Ocelot, modelled on the 2015 Lotus 3-Eleven. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ocelot-locust",
-    "updated_at": "2026-12-03T11:30:11.294855Z"
+    "updated_at": "2026-12-04T07:55:40.756430Z"
   },
   {
     "id": "osprey-journey-78",
@@ -2472,7 +2483,7 @@
     "notes": "A 1970s van from Osprey, modelled on the 1979-1981 Fleetwood Pace Arrow. Returning from past games, it seats six and uses front-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/osprey-journey-78",
-    "updated_at": "2026-12-03T11:30:12.761043Z"
+    "updated_at": "2026-12-04T07:56:33.172403Z"
   },
   {
     "id": "pegassi-bati-801",
@@ -2483,7 +2494,7 @@
     "notes": "A motorbike from Pegassi, modelled on the Ducati 848. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-bati-801",
-    "updated_at": "2026-12-03T11:30:14.054244Z"
+    "updated_at": "2026-12-04T07:56:34.336474Z"
   },
   {
     "id": "pegassi-faggio",
@@ -2494,7 +2505,7 @@
     "notes": "A scooter from Pegassi, modelled on the Piaggio Vespa LX. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-faggio",
-    "updated_at": "2026-12-03T11:31:12.781136Z"
+    "updated_at": "2026-12-04T07:57:22.734099Z"
   },
   {
     "id": "pegassi-infernus-96",
@@ -2505,7 +2516,7 @@
     "notes": "Pegassi's Infernus '96 is a 1990s classic sports car styled after the Lamborghini Diablo. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-infernus-96",
-    "updated_at": "2026-12-03T11:26:31.716654Z"
+    "updated_at": "2026-12-04T07:53:22.497605Z"
   },
   {
     "id": "pegassi-police-tempesta",
@@ -2516,7 +2527,7 @@
     "notes": "The police version of the Pegassi Tempesta, a supercar built for law enforcement on Leonida's roads. New to the series in GTA 6, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-police-tempesta",
-    "updated_at": "2026-12-03T11:28:00.941397Z"
+    "updated_at": "2026-12-04T07:54:26.056959Z"
   },
   {
     "id": "pegassi-speeder",
@@ -2527,7 +2538,7 @@
     "notes": "The Pegassi Speeder is a boat with the look of the Coeur 290 Nighthawk. A series regular, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-speeder",
-    "updated_at": "2026-12-03T11:33:39.170934Z"
+    "updated_at": "2026-12-04T07:58:58.920399Z"
   },
   {
     "id": "pegassi-tempesta",
@@ -2538,7 +2549,7 @@
     "notes": "A supercar from Pegassi, modelled on the Lamborghini Hurac\u00e1n/Centenario. Returning from past games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-tempesta",
-    "updated_at": "2026-12-03T11:27:42.664975Z"
+    "updated_at": "2026-12-04T07:54:02.674395Z"
   },
   {
     "id": "pegassi-toros",
@@ -2549,7 +2560,7 @@
     "notes": "The Pegassi Toros is an SUV with the look of the Lamborghini Urus. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-toros",
-    "updated_at": "2026-12-03T11:32:18.919281Z"
+    "updated_at": "2026-12-04T07:57:23.788958Z"
   },
   {
     "id": "pegassi-vitello",
@@ -2560,7 +2571,7 @@
     "notes": "The Pegassi Vitello is a supercar with the look of the Lamborghini Aventador SV. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-vitello",
-    "updated_at": "2026-12-03T11:26:14.221411Z"
+    "updated_at": "2026-12-04T07:53:05.925218Z"
   },
   {
     "id": "pegassi-zorrusso",
@@ -2571,7 +2582,7 @@
     "notes": "A supercar from GranForma, modelled on the Italdesign Zerouno. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pegassi-zorrusso",
-    "updated_at": "2026-12-03T11:26:21.258354Z"
+    "updated_at": "2026-12-04T07:53:12.918219Z"
   },
   {
     "id": "pfister-astron",
@@ -2582,7 +2593,7 @@
     "notes": "The Pfister Astron is a modern SUV with the look of the Porsche Macan. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pfister-astron",
-    "updated_at": "2026-12-03T11:30:15.450077Z"
+    "updated_at": "2026-12-04T07:55:41.932806Z"
   },
   {
     "id": "pfister-comet-88",
@@ -2593,7 +2604,7 @@
     "notes": "A 1980s sports car from Pfister, modelled on the Rauh-Welt Porsche 911 930. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pfister-comet-88",
-    "updated_at": "2026-12-03T11:26:34.773388Z"
+    "updated_at": "2026-12-04T07:53:20.639461Z"
   },
   {
     "id": "pfister-comet-s2-cabrio",
@@ -2604,7 +2615,7 @@
     "notes": "Pfister's Comet S2 Cabrio is a sports car with a soft top styled after the Porsche 911 Turbo S Cabriolet. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pfister-comet-s2-cabrio",
-    "updated_at": "2026-12-03T11:31:14.392040Z"
+    "updated_at": "2026-12-04T07:56:35.516063Z"
   },
   {
     "id": "pfister-growler",
@@ -2615,7 +2626,7 @@
     "notes": "Pfister's Growler is a sports car styled after the Porsche 718 Cayman. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pfister-growler",
-    "updated_at": "2026-12-03T11:29:18.021304Z"
+    "updated_at": "2026-12-04T07:55:43.254327Z"
   },
   {
     "id": "pfister-neon",
@@ -2626,7 +2637,7 @@
     "notes": "An electric sports car from Pfister, modelled on the Porsche Taycan. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pfister-neon",
-    "updated_at": "2026-12-03T11:28:20.813810Z"
+    "updated_at": "2026-12-04T07:54:44.826835Z"
   },
   {
     "id": "piccia-furia",
@@ -2637,7 +2648,7 @@
     "notes": "Piccia's Furia is a supercar styled after the Ferrari 488 Pista. Back from earlier GTA games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/piccia-furia",
-    "updated_at": "2026-12-03T11:26:28.920546Z"
+    "updated_at": "2026-12-04T07:53:21.699301Z"
   },
   {
     "id": "pomazoom-mobility-scooter",
@@ -2648,7 +2659,7 @@
     "notes": "Maibatsu's Boomazoom (Mobility Scooter) is a scooter styled after the Pride Maxima 3-Wheel. New to the series in GTA 6, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/pomazoom-mobility-scooter",
-    "updated_at": "2026-12-03T11:28:56.135820Z"
+    "updated_at": "2026-12-04T07:54:58.517710Z"
   },
   {
     "id": "principe-alvino-v1",
@@ -2659,7 +2670,7 @@
     "notes": "Principe's Alvino V1 is a motorbike styled after the Ducati Panigale V2 Sport Bike. New to the series in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/principe-alvino-v1",
-    "updated_at": "2026-12-03T11:28:41.927949Z"
+    "updated_at": "2026-12-04T07:55:44.591876Z"
   },
   {
     "id": "principe-esskey",
@@ -2670,7 +2681,7 @@
     "notes": "A Principe motorbike that turns up in GTA 6, sitting alongside the maker's Lectro and Alvino V1. Its stats are still being worked out.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/principe-esskey",
-    "updated_at": "2026-12-03T11:28:43.165678Z"
+    "updated_at": "2026-12-04T07:55:14.820040Z"
   },
   {
     "id": "principe-lectro",
@@ -2681,7 +2692,7 @@
     "notes": "A motorbike from Principe, modelled on the Ducati Streetfighter S. Returning from past games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/principe-lectro",
-    "updated_at": "2026-12-03T11:30:16.893713Z"
+    "updated_at": "2026-12-04T07:56:36.851313Z"
   },
   {
     "id": "progen-emerus",
@@ -2692,7 +2703,7 @@
     "notes": "Progen's Emerus is a supercar styled after the McLaren Senna. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/progen-emerus",
-    "updated_at": "2026-12-03T11:28:22.102017Z"
+    "updated_at": "2026-12-04T07:54:27.203577Z"
   },
   {
     "id": "rugger-rhode",
@@ -2703,7 +2714,7 @@
     "notes": "Rugger's Rhode is a boat styled after the Contender 39ST. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/rugger-rhode",
-    "updated_at": "2026-12-03T11:32:20.248659Z"
+    "updated_at": "2026-12-04T07:57:25.131099Z"
   },
   {
     "id": "rugger-rhode-police",
@@ -2714,7 +2725,7 @@
     "notes": "The police version of the Rugger Rhode, a boat used by Leonida law enforcement. GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/rugger-rhode-police",
-    "updated_at": "2026-12-03T11:35:07.941758Z"
+    "updated_at": "2026-12-04T08:00:27.856924Z"
   },
   {
     "id": "schyster-deviant",
@@ -2725,7 +2736,7 @@
     "notes": "The Schyster Deviant is a muscle car with the look of the 1972 AMC Javelin. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/schyster-deviant",
-    "updated_at": "2026-12-03T11:31:15.803930Z"
+    "updated_at": "2026-12-04T07:57:26.441240Z"
   },
   {
     "id": "schyster-pmp-700",
@@ -2736,7 +2747,7 @@
     "notes": "The Schyster PMP 700 is a sedan with the look of the second-generation Chrysler 300 (LD). First appearing in GTA 6, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/schyster-pmp-700",
-    "updated_at": "2026-12-03T11:31:17.135411Z"
+    "updated_at": "2026-12-04T07:57:27.848857Z"
   },
   {
     "id": "schyster-woodland-85",
@@ -2747,7 +2758,7 @@
     "notes": "A 1980s sedan from Schyster, modelled on the 1986-1988 Chrysler LeBaron Town & Country wagon. A newcomer in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/schyster-woodland-85",
-    "updated_at": "2026-12-03T11:27:15.790967Z"
+    "updated_at": "2026-12-04T07:53:48.886499Z"
   },
   {
     "id": "scorcher",
@@ -2758,7 +2769,7 @@
     "notes": "A bicycle from Del Perro, modelled on the Saracen Zen. Returning from past games, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/scorcher",
-    "updated_at": "2026-12-03T11:33:12.406046Z"
+    "updated_at": "2026-12-04T07:59:00.217992Z"
   },
   {
     "id": "sea-sparrow",
@@ -2769,7 +2780,7 @@
     "notes": "The Sea Sparrow is a helicopter with the look of the Sikorsky S-300. A series regular, it carries two people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/sea-sparrow",
-    "updated_at": "2026-12-03T11:34:43.732744Z"
+    "updated_at": "2026-12-04T07:59:54.795237Z"
   },
   {
     "id": "seashark-hydroblast",
@@ -2780,7 +2791,7 @@
     "notes": "Seashark's Hydroblast is a boat styled after the Sea Doo RXT. Back from earlier GTA games, it carries two people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/seashark-hydroblast",
-    "updated_at": "2026-12-03T11:33:40.717301Z"
+    "updated_at": "2026-12-04T07:59:01.309780Z"
   },
   {
     "id": "seashark-sedna",
@@ -2791,7 +2802,7 @@
     "notes": "A boat from Seashark, modelled on the Sea-Doo RXT-X 300. It makes its series debut in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/seashark-sedna",
-    "updated_at": "2026-12-03T11:33:13.744599Z"
+    "updated_at": "2026-12-04T07:59:02.668182Z"
   },
   {
     "id": "shasa",
@@ -2802,7 +2813,7 @@
     "notes": "The Shasa is a boat with the look of the Sea Ray 350 Sundancer. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/shasa",
-    "updated_at": "2026-12-03T11:31:18.354757Z"
+    "updated_at": "2026-12-04T07:57:28.987040Z"
   },
   {
     "id": "shift-e-fan-e",
@@ -2813,7 +2824,7 @@
     "notes": "An e-scooter from Shift-E, modelled on the Bird One rental e-scooter. A newcomer in GTA 6, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/shift-e-fan-e",
-    "updated_at": "2026-12-03T11:32:21.561065Z"
+    "updated_at": "2026-12-04T07:59:03.836000Z"
   },
   {
     "id": "shitzu-squalo",
@@ -2824,7 +2835,7 @@
     "notes": "The Shitzu Squalo is a boat with the look of the Riviera M290 Sports Cruiser. A series regular, it carries two people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/shitzu-squalo",
-    "updated_at": "2026-12-03T11:33:15.229026Z"
+    "updated_at": "2026-12-04T07:59:22.449328Z"
   },
   {
     "id": "shitzu-tropic",
@@ -2835,7 +2846,7 @@
     "notes": "A boat from Shitzu, modelled on the Sea Ray 300 Sundancer. Returning from past games, it carries four people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/shitzu-tropic",
-    "updated_at": "2026-12-03T11:33:42.362495Z"
+    "updated_at": "2026-12-04T07:59:23.236398Z"
   },
   {
     "id": "sirius-sungrazer-61",
@@ -2846,7 +2857,7 @@
     "notes": "The Sirius Sungrazer '61 is a 1960s coupe with the look of the 1960-1961 Mercury Comet. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/sirius-sungrazer-61",
-    "updated_at": "2026-12-03T11:28:44.547888Z"
+    "updated_at": "2026-12-04T07:55:45.384804Z"
   },
   {
     "id": "sirius-transgressor-67",
@@ -2857,7 +2868,7 @@
     "notes": "A 1960s muscle car from Sirius, modelled on the 1970 Mercury Cougar. A newcomer in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/sirius-transgressor-67",
-    "updated_at": "2026-12-03T11:26:19.703329Z"
+    "updated_at": "2026-12-04T07:53:13.704670Z"
   },
   {
     "id": "speedophile-seashark-2nd-generation",
@@ -2868,7 +2879,7 @@
     "notes": "A compact Speedophile personal watercraft in the style of a Sea-Doo Spark, first seen in Trailer 2. Its final in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/speedophile-seashark-2nd-generation",
-    "updated_at": "2026-12-03T11:34:02.357266Z"
+    "updated_at": "2026-12-04T07:59:24.019234Z"
   },
   {
     "id": "swamp-blaster",
@@ -2879,7 +2890,7 @@
     "notes": "The Swamp Blaster is an off-roader with the look of the Florida swamp buggy. GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/swamp-blaster",
-    "updated_at": "2026-12-03T11:28:46.047521Z"
+    "updated_at": "2026-12-04T07:55:46.464487Z"
   },
   {
     "id": "truffade-thrax",
@@ -2890,7 +2901,7 @@
     "notes": "A supercar from Truffade, modelled on the Bugatti Divo. Returning from past games, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/truffade-thrax",
-    "updated_at": "2026-12-03T11:28:47.304778Z"
+    "updated_at": "2026-12-04T07:54:45.941899Z"
   },
   {
     "id": "ubermacht-apoc",
@@ -2901,7 +2912,7 @@
     "notes": "A reworked take on the \u00dcbermacht Apoc, built as a convertible. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-apoc",
-    "updated_at": "2026-12-03T11:27:03.312980Z"
+    "updated_at": "2026-12-04T07:53:50.053465Z"
   },
   {
     "id": "ubermacht-cypher",
@@ -2912,7 +2923,7 @@
     "notes": "The \u00dcbermacht Cypher is a sports car with the look of the BMW M2 (F87). A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-cypher",
-    "updated_at": "2026-12-03T11:30:38.271020Z"
+    "updated_at": "2026-12-04T07:56:01.574671Z"
   },
   {
     "id": "ubermacht-fcr-1000",
@@ -2923,7 +2934,7 @@
     "notes": "The \u00dcbermacht FCR 1000 is a motorbike with the look of the BMW R100. A series regular, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-fcr-1000",
-    "updated_at": "2026-12-03T11:28:51.629782Z"
+    "updated_at": "2026-12-04T07:54:54.155408Z"
   },
   {
     "id": "ubermacht-rebla-gts",
@@ -2934,7 +2945,7 @@
     "notes": "An SUV from \u00dcbermacht, modelled on the fourth-generation BMW X5 (G05). Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-rebla-gts",
-    "updated_at": "2026-12-03T11:29:35.825167Z"
+    "updated_at": "2026-12-04T07:55:19.361448Z"
   },
   {
     "id": "ubermacht-sentinel-85",
@@ -2945,7 +2956,7 @@
     "notes": "\u00dcbermacht's Sentinel '85 is a 1980s classic sports car styled after the BMW E30 M3. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-sentinel-85",
-    "updated_at": "2026-12-03T11:26:46.220509Z"
+    "updated_at": "2026-12-04T07:53:33.189677Z"
   },
   {
     "id": "ubermacht-sentinel-classic-cabrio",
@@ -2956,7 +2967,7 @@
     "notes": "The soft-top version of the \u00dcbermacht 1980s sports saloon, a convertible take on the E30-era shape seen in official GTA 6 footage.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-sentinel-classic-cabrio",
-    "updated_at": "2026-12-03T11:26:55.755134Z"
+    "updated_at": "2026-12-04T07:53:35.493942Z"
   },
   {
     "id": "ubermacht-sentinel-xs",
@@ -2967,7 +2978,7 @@
     "notes": "\u00dcbermacht's Sentinel XS is a coupe styled after the BMW M3 E92. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-sentinel-xs",
-    "updated_at": "2026-12-03T11:28:05.493535Z"
+    "updated_at": "2026-12-04T07:54:30.415072Z"
   },
   {
     "id": "ubermacht-zion",
@@ -2978,7 +2989,7 @@
     "notes": "The \u00dcbermacht Apoc is a modern coupe with the look of the BMW M6 E63. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/ubermacht-zion",
-    "updated_at": "2026-12-03T11:29:37.208648Z"
+    "updated_at": "2026-12-04T07:56:03.055880Z"
   },
   {
     "id": "unnamed-airgator-fanboat",
@@ -2989,7 +3000,7 @@
     "notes": "A boat modelled on the Panther Airboat. GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-airgator-fanboat",
-    "updated_at": "2026-12-03T11:34:59.701895Z"
+    "updated_at": "2026-12-04T08:00:16.885507Z"
   },
   {
     "id": "unnamed-audi-q7-style-suv",
@@ -3000,7 +3011,7 @@
     "notes": "An SUV modelled on the second-generation Audi Q7. A newcomer in GTA 6, it seats four. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-audi-q7-style-suv",
-    "updated_at": "2026-12-03T11:33:16.576657Z"
+    "updated_at": "2026-12-04T07:58:21.900140Z"
   },
   {
     "id": "unnamed-azimut-85-style-yacht",
@@ -3011,7 +3022,7 @@
     "notes": "A boat modelled on the Azimut 85. It makes its series debut in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-azimut-85-style-yacht",
-    "updated_at": "2026-12-03T11:34:19.472053Z"
+    "updated_at": "2026-12-04T07:59:35.276896Z"
   },
   {
     "id": "unnamed-azimut-atlantis-45-style-yacht",
@@ -3022,7 +3033,7 @@
     "notes": "A boat modelled on the Azimut Atlantis 45. It makes its series debut in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-azimut-atlantis-45-style-yacht",
-    "updated_at": "2026-12-03T11:34:20.993664Z"
+    "updated_at": "2026-12-04T07:59:36.361869Z"
   },
   {
     "id": "unnamed-baggage-trailer",
@@ -3033,7 +3044,7 @@
     "notes": "A low airport baggage trailer, the kind pulled in trains behind a tug, seen in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-baggage-trailer",
-    "updated_at": "2026-12-03T11:34:05.442108Z"
+    "updated_at": "2026-12-04T07:59:41.235034Z"
   },
   {
     "id": "unnamed-bavaria-sr33-style-boat",
@@ -3044,7 +3055,7 @@
     "notes": "A boat modelled on the Bavaria SR33. GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-bavaria-sr33-style-boat",
-    "updated_at": "2026-12-03T11:34:22.453164Z"
+    "updated_at": "2026-12-04T07:59:55.859182Z"
   },
   {
     "id": "unnamed-brute-excavator",
@@ -3055,7 +3066,7 @@
     "notes": "A Brute tracked excavator working on Leonida's building sites, seen in An Extended Look. It may be one of the looks of the B3000 Excavator.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-brute-excavator",
-    "updated_at": "2026-12-03T11:33:43.636822Z"
+    "updated_at": "2026-12-04T07:59:25.187855Z"
   },
   {
     "id": "unnamed-buckingham-civilian-helicopter",
@@ -3066,7 +3077,7 @@
     "notes": "A civilian Buckingham helicopter that shares its airframe with the police version, seen flying in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-buckingham-civilian-helicopter",
-    "updated_at": "2026-12-03T11:34:23.837601Z"
+    "updated_at": "2026-12-04T07:59:56.927273Z"
   },
   {
     "id": "unnamed-car-trailer",
@@ -3077,7 +3088,7 @@
     "notes": "A flat car transporter trailer in the style of an Ifor Williams CT177, seen hitched up in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-car-trailer",
-    "updated_at": "2026-12-03T11:29:19.474533Z"
+    "updated_at": "2026-12-04T07:54:46.967079Z"
   },
   {
     "id": "unnamed-classic-car",
@@ -3088,7 +3099,7 @@
     "notes": "An older car glimpsed parked on Shore Drive in a Vintage Vice City Pack screenshot. Too little of it is visible to name it yet.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-classic-car",
-    "updated_at": "2026-12-03T11:34:44.976454Z"
+    "updated_at": "2026-12-04T08:00:19.165745Z"
   },
   {
     "id": "unnamed-cruise-ship",
@@ -3099,7 +3110,7 @@
     "notes": "A boat modelled on the Royal Caribbean Voyager-class cruise ship. It is new to the series in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-cruise-ship",
-    "updated_at": "2026-12-03T11:33:22.127666Z"
+    "updated_at": "2026-12-04T07:59:06.091212Z"
   },
   {
     "id": "unnamed-de-hoop-brion-style-barge",
@@ -3110,7 +3121,7 @@
     "notes": "A boat modelled on the Shipyard De Hoop \"Brion\" roll-on/roll-off barge. GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-de-hoop-brion-style-barge",
-    "updated_at": "2026-12-03T11:33:17.891286Z"
+    "updated_at": "2026-12-04T07:58:23.095752Z"
   },
   {
     "id": "unnamed-del-perro-electric-bike",
@@ -3121,7 +3132,7 @@
     "notes": "A Del Perro electric mountain bike in the style of a Santa Cruz Vala, seen in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-del-perro-electric-bike",
-    "updated_at": "2026-12-03T11:31:19.922628Z"
+    "updated_at": "2026-12-04T07:56:38.123627Z"
   },
   {
     "id": "unnamed-dive-boat",
@@ -3132,7 +3143,7 @@
     "notes": "A boat modelled on the Crusader Boats GFY. GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-dive-boat",
-    "updated_at": "2026-12-03T11:34:06.771158Z"
+    "updated_at": "2026-12-04T07:59:27.405593Z"
   },
   {
     "id": "unnamed-dodge-dakota-style-convertible-pickup",
@@ -3143,7 +3154,7 @@
     "notes": "A pickup truck modelled on the 1989-1991 Dodge Dakota convertible. First appearing in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-dodge-dakota-style-convertible-pickup",
-    "updated_at": "2026-12-03T11:32:22.851127Z"
+    "updated_at": "2026-12-04T07:57:30.163793Z"
   },
   {
     "id": "unnamed-eurocopter-ec135-style-police-helicopter",
@@ -3154,7 +3165,7 @@
     "notes": "A police helicopter with the twin-engine lines of a Eurocopter EC135 and markings along its tail boom, shown in the Jason and Lucia 02 artwork.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-eurocopter-ec135-style-police-helicopter",
-    "updated_at": "2026-12-03T11:34:04.005828Z"
+    "updated_at": "2026-12-04T07:59:37.650077Z"
   },
   {
     "id": "unnamed-ferry",
@@ -3165,7 +3176,7 @@
     "notes": "A boat. It makes its series debut in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-ferry",
-    "updated_at": "2026-12-03T11:34:29.638217Z"
+    "updated_at": "2026-12-04T08:00:00.437711Z"
   },
   {
     "id": "unnamed-fishing-boat",
@@ -3176,7 +3187,7 @@
     "notes": "A boat modelled on the Steiger Craft 31 Miami. It is new to the series in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-fishing-boat",
-    "updated_at": "2026-12-03T11:33:49.226958Z"
+    "updated_at": "2026-12-04T07:59:07.215159Z"
   },
   {
     "id": "unnamed-ford-f-series-style-flatbed-truck",
@@ -3187,7 +3198,7 @@
     "notes": "A pickup truck modelled on the sixth-generation Ford F-Series. First appearing in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-ford-f-series-style-flatbed-truck",
-    "updated_at": "2026-12-03T11:28:48.914474Z"
+    "updated_at": "2026-12-04T07:56:39.240718Z"
   },
   {
     "id": "unnamed-ford-f-series-style-medium-duty-truck",
@@ -3198,7 +3209,7 @@
     "notes": "A commercial truck modelled on the seventh-generation Ford F-Series medium duty. A newcomer in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-ford-f-series-style-medium-duty-truck",
-    "updated_at": "2026-12-03T11:30:18.230975Z"
+    "updated_at": "2026-12-04T07:57:31.316605Z"
   },
   {
     "id": "unnamed-ford-f-series-style-pickup",
@@ -3209,7 +3220,7 @@
     "notes": "A pickup truck modelled on the third-generation Ford F-Series. New to the series in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-ford-f-series-style-pickup",
-    "updated_at": "2026-12-03T11:32:24.084661Z"
+    "updated_at": "2026-12-04T07:57:32.535906Z"
   },
   {
     "id": "unnamed-ford-f-series-style-tow-truck",
@@ -3220,7 +3231,7 @@
     "notes": "A utility vehicle modelled on the sixth-generation Ford F-Series tow truck. First appearing in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-ford-f-series-style-tow-truck",
-    "updated_at": "2026-12-03T11:27:27.697201Z"
+    "updated_at": "2026-12-04T07:54:27.994437Z"
   },
   {
     "id": "unnamed-frauscher-1017-gt-style-boat",
@@ -3231,7 +3242,7 @@
     "notes": "A boat modelled on the Frauscher 1017 GT. It is new to the series in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-frauscher-1017-gt-style-boat",
-    "updated_at": "2026-12-03T11:34:25.322425Z"
+    "updated_at": "2026-12-04T07:59:38.764998Z"
   },
   {
     "id": "unnamed-freightliner-m2-style-truck",
@@ -3242,7 +3253,7 @@
     "notes": "A modern box truck with the cab of a Freightliner M2, seen making deliveries in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-freightliner-m2-style-truck",
-    "updated_at": "2026-12-03T11:33:19.139437Z"
+    "updated_at": "2026-12-04T07:58:23.876260Z"
   },
   {
     "id": "unnamed-international-4700-style-truck",
@@ -3253,7 +3264,7 @@
     "notes": "A medium-duty work truck with the boxy lines of an International 4700, seen in official screenshots. Its in-game name is still unknown.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-international-4700-style-truck",
-    "updated_at": "2026-12-03T11:33:44.999680Z"
+    "updated_at": "2026-12-04T07:59:39.963539Z"
   },
   {
     "id": "unnamed-international-s-1700-style-truck",
@@ -3264,7 +3275,7 @@
     "notes": "A medium-duty truck seen as a tow truck in Trailer 1 and in other bodies in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-international-s-1700-style-truck",
-    "updated_at": "2026-12-03T11:35:01.001906Z"
+    "updated_at": "2026-12-04T08:00:18.048721Z"
   },
   {
     "id": "unnamed-international-s-series-style-semi-truck",
@@ -3275,7 +3286,7 @@
     "notes": "A utility vehicle modelled on the International S-Series. First appearing in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-international-s-series-style-semi-truck",
-    "updated_at": "2026-12-03T11:32:25.581369Z"
+    "updated_at": "2026-12-04T07:58:24.959119Z"
   },
   {
     "id": "unnamed-jet-ski-trailer",
@@ -3286,7 +3297,7 @@
     "notes": "A small trailer built to carry a jet ski to the water, seen in Trailer 2 and the launch trailer.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-jet-ski-trailer",
-    "updated_at": "2026-12-03T11:35:09.134214Z"
+    "updated_at": "2026-12-04T08:00:28.925459Z"
   },
   {
     "id": "unnamed-kellison-j4-style-sports-car",
@@ -3297,7 +3308,7 @@
     "notes": "A classic sports car modelled on the Kellison J4 coupe kit cars of the 1950s. First appearing in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-kellison-j4-style-sports-car",
-    "updated_at": "2026-12-03T11:32:26.912702Z"
+    "updated_at": "2026-12-04T07:57:33.319353Z"
   },
   {
     "id": "unnamed-lurssen-coral-ocean-style-superyacht",
@@ -3308,7 +3319,7 @@
     "notes": "A boat modelled on the L\u00fcrssen 73m Coral Ocean. GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-lurssen-coral-ocean-style-superyacht",
-    "updated_at": "2026-12-03T11:33:46.327878Z"
+    "updated_at": "2026-12-04T07:59:04.988036Z"
   },
   {
     "id": "unnamed-maibatsu-excavator",
@@ -3319,7 +3330,7 @@
     "notes": "A compact Maibatsu digger seen on a work site in the launch trailer. Its in-game name has not been confirmed.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-maibatsu-excavator",
-    "updated_at": "2026-12-03T11:32:28.277805Z"
+    "updated_at": "2026-12-04T07:57:34.431549Z"
   },
   {
     "id": "unnamed-mercedes-benz-cle-style-convertible",
@@ -3330,7 +3341,7 @@
     "notes": "A coupe modelled on the Mercedes-Benz CLE Cabriolet (A236). A newcomer in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-mercedes-benz-cle-style-convertible",
-    "updated_at": "2026-12-03T11:32:29.723093Z"
+    "updated_at": "2026-12-04T07:57:35.493505Z"
   },
   {
     "id": "unnamed-metrorail-train",
@@ -3341,7 +3352,7 @@
     "notes": "A service vehicle modelled on the Hitachi Rail cars of the Miami-Dade Metrorail. It makes its series debut in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-metrorail-train",
-    "updated_at": "2026-12-03T11:31:21.466495Z"
+    "updated_at": "2026-12-04T07:57:36.565164Z"
   },
   {
     "id": "unnamed-nagasaki-boat",
@@ -3352,7 +3363,7 @@
     "notes": "A Nagasaki jet boat with the look of a Yamaha 242 Limited, cruising Leonida's waters in Trailer 1 and Trailer 2.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-nagasaki-boat",
-    "updated_at": "2026-12-03T11:31:22.985033Z"
+    "updated_at": "2026-12-04T07:57:37.872558Z"
   },
   {
     "id": "unnamed-nagasaki-carbon-rs-stock-motorcycle",
@@ -3363,7 +3374,7 @@
     "notes": "A plainer, factory-spec version of the Nagasaki Carbon RS sports bike, seen in Trailer 1 and An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-nagasaki-carbon-rs-stock-motorcycle",
-    "updated_at": "2026-12-03T11:33:47.766381Z"
+    "updated_at": "2026-12-04T07:59:26.312858Z"
   },
   {
     "id": "unnamed-passenger-stair-trailer",
@@ -3374,7 +3385,7 @@
     "notes": "A mobile set of boarding stairs used at the airport to get passengers on and off planes, seen in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-passenger-stair-trailer",
-    "updated_at": "2026-12-03T11:34:30.893084Z"
+    "updated_at": "2026-12-04T07:59:42.357830Z"
   },
   {
     "id": "unnamed-rb-s-ii-style-coast-guard-boat",
@@ -3385,7 +3396,7 @@
     "notes": "A boat modelled on the Response Boat - Small II (RB-S II). GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-rb-s-ii-style-coast-guard-boat",
-    "updated_at": "2026-12-03T11:34:26.687985Z"
+    "updated_at": "2026-12-04T07:59:58.014734Z"
   },
   {
     "id": "unnamed-rb-s-style-patrol-boat",
@@ -3396,7 +3407,7 @@
     "notes": "A boat modelled on the Defender-class Response Boat - Small (RB-S). It makes its series debut in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-rb-s-style-patrol-boat",
-    "updated_at": "2026-12-03T11:33:20.639538Z"
+    "updated_at": "2026-12-04T07:58:26.098858Z"
   },
   {
     "id": "unnamed-self-propelled-barge",
@@ -3407,7 +3418,7 @@
     "notes": "A cargo barge with a small cabin at the bow, carrying containers through the Leonida Keys in both main trailers.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-self-propelled-barge",
-    "updated_at": "2026-12-03T11:32:33.072582Z"
+    "updated_at": "2026-12-04T07:56:41.759837Z"
   },
   {
     "id": "unnamed-shrimp-boat",
@@ -3418,7 +3429,7 @@
     "notes": "A working shrimp trawler, seen passing under a road bridge in the Leonida Keys in Trailer 1 and on the Keys postcard.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-shrimp-boat",
-    "updated_at": "2026-12-03T11:31:27.176946Z"
+    "updated_at": "2026-12-04T07:57:43.715397Z"
   },
   {
     "id": "unnamed-skater-388-style-powerboat",
@@ -3429,7 +3440,7 @@
     "notes": "A boat modelled on the Skater 388. It makes its series debut in GTA 6. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-skater-388-style-powerboat",
-    "updated_at": "2026-12-03T11:34:28.145610Z"
+    "updated_at": "2026-12-04T07:59:59.155223Z"
   },
   {
     "id": "unnamed-suzuki-gsx-r1000-style-sports-bike",
@@ -3440,7 +3451,7 @@
     "notes": "A motorbike modelled on the 2017 Suzuki GSX-R1000. A newcomer in GTA 6, it seats two. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-suzuki-gsx-r1000-style-sports-bike",
-    "updated_at": "2026-12-03T11:31:24.337328Z"
+    "updated_at": "2026-12-04T07:56:40.416949Z"
   },
   {
     "id": "unnamed-telehandler",
@@ -3451,7 +3462,7 @@
     "notes": "A yellow telescopic handler used on building and port sites, parked beside shipping containers in the launch trailer.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-telehandler",
-    "updated_at": "2026-12-03T11:33:50.575077Z"
+    "updated_at": "2026-12-04T07:59:28.688189Z"
   },
   {
     "id": "unnamed-tethered-aerostat-radar-system-style-aerostat",
@@ -3462,7 +3473,7 @@
     "notes": "A tethered radar balloon floating over the Leonida Keys, modelled on the real aerostat at Cudjoe Key and seen in both main trailers.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-tethered-aerostat-radar-system-style-aerostat",
-    "updated_at": "2026-12-03T11:31:25.816493Z"
+    "updated_at": "2026-12-04T07:57:39.033797Z"
   },
   {
     "id": "unnamed-twin-axle-boat-trailer",
@@ -3473,7 +3484,7 @@
     "notes": "A longer two-axle boat trailer, seen hitched to a Vapid lifeguard pickup on Vice Beach in Trailer 1.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-twin-axle-boat-trailer",
-    "updated_at": "2026-12-03T11:29:20.727760Z"
+    "updated_at": "2026-12-04T07:55:47.608826Z"
   },
   {
     "id": "unnamed-twinjet",
@@ -3484,7 +3495,7 @@
     "notes": "A twin-engine airliner in the style of a Boeing 767, shown coming in to land over Vice City on Rockstar's site and in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-twinjet",
-    "updated_at": "2026-12-03T11:33:23.637073Z"
+    "updated_at": "2026-12-04T07:58:27.338648Z"
   },
   {
     "id": "unnamed-utility-trailer",
@@ -3495,7 +3506,7 @@
     "notes": "A small open utility trailer for hauling gear behind a car or pickup, seen in An Extended Look and official screenshots.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-utility-trailer",
-    "updated_at": "2026-12-03T11:34:08.339773Z"
+    "updated_at": "2026-12-04T07:59:30.017801Z"
   },
   {
     "id": "unnamed-vapid-cargo-van-e-series-style",
@@ -3506,7 +3517,7 @@
     "notes": "A van modelled on the 2008-2014 Ford E-Series (Econoline). A newcomer in GTA 6, it carries ten people. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-vapid-cargo-van-e-series-style",
-    "updated_at": "2026-12-03T11:32:30.949672Z"
+    "updated_at": "2026-12-04T07:57:41.280311Z"
   },
   {
     "id": "unnamed-vcia-airport-train",
@@ -3517,7 +3528,7 @@
     "notes": "The automated people-mover that links terminals at Vice City International Airport, seen in An Extended Look.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-vcia-airport-train",
-    "updated_at": "2026-12-03T11:30:19.777240Z"
+    "updated_at": "2026-12-04T07:57:40.163210Z"
   },
   {
     "id": "unnamed-viewliner-style-railroad-car",
@@ -3528,7 +3539,7 @@
     "notes": "A long-distance passenger rail car in the style of an Amtrak Viewliner, seen in An Extended Look and on the official website.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-viewliner-style-railroad-car",
-    "updated_at": "2026-12-03T11:32:32.243015Z"
+    "updated_at": "2026-12-04T07:57:42.577653Z"
   },
   {
     "id": "unnamed-water-taxi",
@@ -3539,7 +3550,7 @@
     "notes": "A boat modelled on the Water Taxi Miami hop-on hop-off boats. GTA 6 is its first appearance in the series. Its in-game name is not yet known.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/unnamed-water-taxi",
-    "updated_at": "2026-12-03T11:33:24.854823Z"
+    "updated_at": "2026-12-04T07:59:08.282075Z"
   },
   {
     "id": "vapid-aleutian",
@@ -3550,7 +3561,7 @@
     "notes": "The Vapid Aleutian is a modern SUV with the look of the fourth-generation Ford Expedition (U553). A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-aleutian",
-    "updated_at": "2026-12-03T11:29:21.991613Z"
+    "updated_at": "2026-12-04T07:55:48.961921Z"
   },
   {
     "id": "vapid-caracara",
@@ -3561,7 +3572,7 @@
     "notes": "Vapid's Caracara is an off-roader styled after the Ford F-150. Back from earlier GTA games, it seats five and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-caracara",
-    "updated_at": "2026-12-03T11:30:21.196833Z"
+    "updated_at": "2026-12-04T07:57:44.498694Z"
   },
   {
     "id": "vapid-caracara-4x4",
@@ -3572,7 +3583,7 @@
     "notes": "An off-roader from Vapid, modelled on the 2nd gen Ford F-150 Raptor (P552). Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-caracara-4x4",
-    "updated_at": "2026-12-03T11:28:02.571772Z"
+    "updated_at": "2026-12-04T07:55:50.089963Z"
   },
   {
     "id": "vapid-dominator",
@@ -3583,7 +3594,7 @@
     "notes": "The Vapid Dominator is a muscle car with the look of the Ford Mustang. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-dominator",
-    "updated_at": "2026-12-03T11:31:28.569282Z"
+    "updated_at": "2026-12-04T07:58:28.521681Z"
   },
   {
     "id": "vapid-dominator-65",
@@ -3594,7 +3605,7 @@
     "notes": "Vapid's Dominator '65 is a 1960s muscle car styled after the Ford Mustang (1st Gen). New to the series in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-dominator-65",
-    "updated_at": "2026-12-03T11:30:22.572333Z"
+    "updated_at": "2026-12-04T07:55:51.209346Z"
   },
   {
     "id": "vapid-dominator-asp",
@@ -3605,7 +3616,7 @@
     "notes": "A muscle car from Vapid, modelled on the Ford Mustang SVT Cobra R (New Edge). Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-dominator-asp",
-    "updated_at": "2026-12-03T11:30:23.964505Z"
+    "updated_at": "2026-12-04T07:56:43.081447Z"
   },
   {
     "id": "vapid-dominator-gt",
@@ -3616,7 +3627,7 @@
     "notes": "The Vapid Dominator GT is a muscle car with the look of the 2018-2023 Ford Mustang Convertible. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-dominator-gt",
-    "updated_at": "2026-12-03T11:30:25.505316Z"
+    "updated_at": "2026-12-04T07:56:44.314291Z"
   },
   {
     "id": "vapid-dominator-gtx",
@@ -3627,7 +3638,7 @@
     "notes": "Vapid's Dominator GTX is a muscle car styled after the sixth-generation Ford Mustang. Back from earlier GTA games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-dominator-gtx",
-    "updated_at": "2026-12-03T11:29:23.422080Z"
+    "updated_at": "2026-12-04T07:55:15.972079Z"
   },
   {
     "id": "vapid-ganado",
@@ -3638,7 +3649,7 @@
     "notes": "A 1970s pickup truck from Vapid, modelled on the Ford Ranchero (5th generation). A newcomer in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-ganado",
-    "updated_at": "2026-12-03T11:29:24.863536Z"
+    "updated_at": "2026-12-04T07:55:17.184575Z"
   },
   {
     "id": "vapid-golfer",
@@ -3649,7 +3660,7 @@
     "notes": "Vapid's golf cart, a small modern utility runabout new to the series in GTA 6. It carries no tracker, so it is easy to take.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-golfer",
-    "updated_at": "2026-12-03T11:29:26.246791Z"
+    "updated_at": "2026-12-04T07:55:52.404475Z"
   },
   {
     "id": "vapid-guardian",
@@ -3660,7 +3671,7 @@
     "notes": "A Vapid truck listed in GTA 6's industrial class. Its stats, price and where to find one have not been confirmed yet.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-guardian",
-    "updated_at": "2026-12-03T11:31:30.148857Z"
+    "updated_at": "2026-12-04T07:56:45.400065Z"
   },
   {
     "id": "vapid-hustler-32",
@@ -3671,7 +3682,7 @@
     "notes": "A 1930s muscle car from Vapid, modelled on the 1932 Ford coupe. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-hustler-32",
-    "updated_at": "2026-12-03T11:27:55.336056Z"
+    "updated_at": "2026-12-04T07:55:53.536630Z"
   },
   {
     "id": "vapid-lowline",
@@ -3682,7 +3693,7 @@
     "notes": "Vapid's Lowline is a sedan styled after the 2013-2019 Ford Taurus. New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-lowline",
-    "updated_at": "2026-12-03T11:26:57.388883Z"
+    "updated_at": "2026-12-04T07:53:44.401939Z"
   },
   {
     "id": "vapid-marshall",
@@ -3693,7 +3704,7 @@
     "notes": "A Vapid off-roader built on a heavy-duty pickup base in the style of a modern Ford Super Duty. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-marshall",
-    "updated_at": "2026-12-03T11:31:31.795648Z"
+    "updated_at": "2026-12-04T07:56:46.563405Z"
   },
   {
     "id": "vapid-minivan",
@@ -3704,7 +3715,7 @@
     "notes": "Vapid's Minivan is a van styled after the Ford Windstar. Back from earlier GTA games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-minivan",
-    "updated_at": "2026-12-03T11:32:36.190868Z"
+    "updated_at": "2026-12-04T07:57:47.238767Z"
   },
   {
     "id": "vapid-montagne",
@@ -3715,7 +3726,7 @@
     "notes": "Vapid's Montagne is an SUV styled after the fifth-generation Ford Explorer (2016 facelift). New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-montagne",
-    "updated_at": "2026-12-03T11:27:29.183450Z"
+    "updated_at": "2026-12-04T07:54:11.126932Z"
   },
   {
     "id": "vapid-montagne-pickup",
@@ -3726,7 +3737,7 @@
     "notes": "An off-roader from Vapid, modelled on the second-generation Ford Explorer Sport Trac. A newcomer in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-montagne-pickup",
-    "updated_at": "2026-12-03T11:30:27.113274Z"
+    "updated_at": "2026-12-04T07:57:48.347610Z"
   },
   {
     "id": "vapid-montagne-pickup-lifeguard",
@@ -3737,7 +3748,7 @@
     "notes": "The lifeguard version of the Vapid Montagne Pickup, used by beach lifeguards. First appearing in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-montagne-pickup-lifeguard",
-    "updated_at": "2026-12-03T11:31:33.378536Z"
+    "updated_at": "2026-12-04T07:57:49.147712Z"
   },
   {
     "id": "vapid-montagne-police-unmarked",
@@ -3748,7 +3759,7 @@
     "notes": "An unmarked police version of the Vapid Montagne SUV, used by plain-clothes officers who would rather not be noticed on Leonida's roads.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-montagne-police-unmarked",
-    "updated_at": "2026-12-03T11:27:56.748963Z"
+    "updated_at": "2026-12-04T07:55:18.243753Z"
   },
   {
     "id": "vapid-montagne-xl",
@@ -3759,7 +3770,7 @@
     "notes": "Vapid's Montagne XL is an SUV styled after the second-generation Ford Explorer. New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-montagne-xl",
-    "updated_at": "2026-12-03T11:26:16.835632Z"
+    "updated_at": "2026-12-04T07:53:10.648215Z"
   },
   {
     "id": "vapid-police-cruiser-stanier-le",
@@ -3770,7 +3781,7 @@
     "notes": "The police version of the Vapid Stanier G2, used by Leonida law enforcement. Back from earlier GTA games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-police-cruiser-stanier-le",
-    "updated_at": "2026-12-03T11:30:28.815787Z"
+    "updated_at": "2026-12-04T07:57:50.385732Z"
   },
   {
     "id": "vapid-police-ghost-stanier-le",
@@ -3781,7 +3792,7 @@
     "notes": "The police version of the Vapid Stanier G2, used by Leonida law enforcement. A newcomer in GTA 6, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-police-ghost-stanier-le",
-    "updated_at": "2026-12-03T11:30:30.114743Z"
+    "updated_at": "2026-12-04T07:57:51.505353Z"
   },
   {
     "id": "vapid-police-lowline",
@@ -3792,7 +3803,7 @@
     "notes": "The police version of the Vapid Lowline, used by Leonida law enforcement. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-police-lowline",
-    "updated_at": "2026-12-03T11:29:27.619792Z"
+    "updated_at": "2026-12-04T07:55:54.655106Z"
   },
   {
     "id": "vapid-police-montagne",
@@ -3803,7 +3814,7 @@
     "notes": "The police version of the Vapid Montagne, used by Leonida law enforcement. A newcomer in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-police-montagne",
-    "updated_at": "2026-12-03T11:29:28.996191Z"
+    "updated_at": "2026-12-04T07:55:55.759558Z"
   },
   {
     "id": "vapid-reclaimer",
@@ -3814,7 +3825,7 @@
     "notes": "Vapid's Reclaimer is an off-roader styled after the 2019-2023 Ford Ranger (T6). New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-reclaimer",
-    "updated_at": "2026-12-03T11:28:23.755518Z"
+    "updated_at": "2026-12-04T07:54:48.156150Z"
   },
   {
     "id": "vapid-reclaimer-70s",
@@ -3825,7 +3836,7 @@
     "notes": "A 1970s-era Vapid off-roader that shares its name with the modern Reclaimer pickup. It is new in GTA 6 and has no tracker fitted.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-reclaimer-70s",
-    "updated_at": "2026-12-03T11:27:58.289724Z"
+    "updated_at": "2026-12-04T07:54:49.467098Z"
   },
   {
     "id": "vapid-riata-classic",
@@ -3836,7 +3847,7 @@
     "notes": "Vapid's Riata Classic is an SUV styled after the first-generation Ford Bronco. New to the series in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-riata-classic",
-    "updated_at": "2026-12-03T11:29:30.369460Z"
+    "updated_at": "2026-12-04T07:56:47.984610Z"
   },
   {
     "id": "vapid-rumpo",
@@ -3847,7 +3858,7 @@
     "notes": "The Vapid Rumpo is a van with the look of the Ford E-Series. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-rumpo",
-    "updated_at": "2026-12-03T11:27:00.242317Z"
+    "updated_at": "2026-12-04T07:54:50.526874Z"
   },
   {
     "id": "vapid-sadler",
@@ -3858,7 +3869,7 @@
     "notes": "The Vapid Sadler is a utility vehicle with the look of the first Generation Ford F250 Super Duty. A series regular, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-sadler",
-    "updated_at": "2026-12-03T11:30:31.480782Z"
+    "updated_at": "2026-12-04T07:56:49.043095Z"
   },
   {
     "id": "vapid-sandking-monster-second-generation",
@@ -3869,7 +3880,7 @@
     "notes": "The Vapid Liberator is an off-roader with the look of the fourth-generation Ford Super Duty. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-sandking-monster-second-generation",
-    "updated_at": "2026-12-03T11:32:34.624161Z"
+    "updated_at": "2026-12-04T07:57:45.975385Z"
   },
   {
     "id": "vapid-sandking-xl",
@@ -3880,7 +3891,7 @@
     "notes": "An off-roader from Vapid, modelled on the Ford Super Duty. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-sandking-xl",
-    "updated_at": "2026-12-03T11:28:24.954546Z"
+    "updated_at": "2026-12-04T07:55:56.544877Z"
   },
   {
     "id": "vapid-sandking-xt",
@@ -3891,7 +3902,7 @@
     "notes": "The Vapid Sandking XT is an off-roader with the look of the fourth-generation Ford Super Duty (2020 F-450). First appearing in GTA 6, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-sandking-xt",
-    "updated_at": "2026-12-03T11:27:30.552655Z"
+    "updated_at": "2026-12-04T07:54:04.235695Z"
   },
   {
     "id": "vapid-shifter",
@@ -3902,7 +3913,7 @@
     "notes": "A van from Vapid, modelled on the fourth-generation Ford Transit. A newcomer in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-shifter",
-    "updated_at": "2026-12-03T11:26:25.230402Z"
+    "updated_at": "2026-12-04T07:53:16.949711Z"
   },
   {
     "id": "vapid-shuttle",
@@ -3913,7 +3924,7 @@
     "notes": "The Vapid Shuttle is a van with the look of the fourth-generation Ford Transit. First appearing in GTA 6, it carries ten people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-shuttle",
-    "updated_at": "2026-12-03T11:29:31.689055Z"
+    "updated_at": "2026-12-04T07:56:49.825158Z"
   },
   {
     "id": "vapid-slamvan-56",
@@ -3924,7 +3935,7 @@
     "notes": "A 1950s muscle car from Vapid, modelled on the Rat-rodded 1953-1956 Ford F-Series pickup. Returning from past games, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-slamvan-56",
-    "updated_at": "2026-12-03T11:34:09.702728Z"
+    "updated_at": "2026-12-04T07:59:43.513110Z"
   },
   {
     "id": "vapid-speedo",
@@ -3935,7 +3946,7 @@
     "notes": "The Vapid Speedo is a van with the look of the 2003-present Chevrolet Express van. A series regular, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-speedo",
-    "updated_at": "2026-12-03T11:31:34.592046Z"
+    "updated_at": "2026-12-04T07:56:51.115252Z"
   },
   {
     "id": "vapid-stanier-98",
@@ -3946,7 +3957,7 @@
     "notes": "A 1990s sedan from Vapid, modelled on the Ford Crown Victoria. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-stanier-98",
-    "updated_at": "2026-12-03T11:31:36.235632Z"
+    "updated_at": "2026-12-04T07:57:52.611621Z"
   },
   {
     "id": "vapid-stanier-g2",
@@ -3957,7 +3968,7 @@
     "notes": "A late-1990s Vapid four-door in the Crown Victoria mould, seen often in pre-launch footage. It may be the same car that appears in the game as the Stanier '98.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-stanier-g2",
-    "updated_at": "2026-12-03T11:30:32.785647Z"
+    "updated_at": "2026-12-04T07:56:52.447810Z"
   },
   {
     "id": "vapid-stanier-g2-donk",
@@ -3968,7 +3979,7 @@
     "notes": "The late-1990s Vapid Stanier sedan raised on huge wheels in classic donk style, first spotted in Trailer 1.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-stanier-g2-donk",
-    "updated_at": "2026-12-03T11:31:37.694596Z"
+    "updated_at": "2026-12-04T07:57:53.396816Z"
   },
   {
     "id": "vapid-stanier-taxi",
@@ -3979,7 +3990,7 @@
     "notes": "The taxi version of the Vapid Stanier '98, working as a cab around Leonida. Returning from past games, it seats four and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-stanier-taxi",
-    "updated_at": "2026-12-03T11:29:33.068050Z"
+    "updated_at": "2026-12-04T07:55:57.712062Z"
   },
   {
     "id": "vapid-tow-truck",
@@ -3990,7 +4001,7 @@
     "notes": "A utility vehicle, spotted in Trailer 1.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vapid-tow-truck",
-    "updated_at": "2026-12-03T11:32:37.740344Z"
+    "updated_at": "2026-12-04T07:58:29.833917Z"
   },
   {
     "id": "vice-city-metro-mule",
@@ -4001,7 +4012,7 @@
     "notes": "The Vice City Metro Mule is a service vehicle with the look of the Innovia APM 100. It is new to the series in GTA 6.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vice-city-metro-mule",
-    "updated_at": "2026-12-03T11:32:39.227160Z"
+    "updated_at": "2026-12-04T07:58:31.115363Z"
   },
   {
     "id": "vulcar-ingot",
@@ -4012,7 +4023,7 @@
     "notes": "Vulcar's Ingot is a sedan styled after the VW Passat wagon. Back from earlier GTA games, it seats four and uses front-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vulcar-ingot",
-    "updated_at": "2026-12-03T11:30:34.182523Z"
+    "updated_at": "2026-12-04T07:55:58.814556Z"
   },
   {
     "id": "vysser-neo",
@@ -4023,7 +4034,7 @@
     "notes": "The Vysser Neo is a sports car with the look of the Spyker C8 Aileron. A series regular, it seats two and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/vysser-neo",
-    "updated_at": "2026-12-03T11:31:39.041049Z"
+    "updated_at": "2026-12-04T07:56:53.741236Z"
   },
   {
     "id": "western-cliffhanger",
@@ -4034,7 +4045,7 @@
     "notes": "A stripped-down, flat-track inspired stunt motorcycle built for high-torque hill climbing and agile off-road trail riding.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/western-cliffhanger",
-    "updated_at": "2026-12-03T11:32:40.530148Z"
+    "updated_at": "2026-12-04T07:57:54.600162Z"
   },
   {
     "id": "western-company-duster",
@@ -4045,7 +4056,7 @@
     "notes": "A plane from Western Company, modelled on the Stearman Model 75. Returning from past games, it carries two people.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/western-company-duster",
-    "updated_at": "2026-12-03T11:34:46.269211Z"
+    "updated_at": "2026-12-04T08:00:01.639215Z"
   },
   {
     "id": "western-nightblade",
@@ -4056,7 +4067,7 @@
     "notes": "Western Motorcycle Company's Nightblade is a motorbike styled after the Harley-Davidson Night Rod Special. Back from earlier GTA games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/western-nightblade",
-    "updated_at": "2026-12-03T11:29:34.462940Z"
+    "updated_at": "2026-12-04T07:56:00.068798Z"
   },
   {
     "id": "western-sovereign-107",
@@ -4067,7 +4078,7 @@
     "notes": "A motorbike from Western Motorcycle Company, modelled on the Harley Davidson Road King. Returning from past games, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/western-sovereign-107",
-    "updated_at": "2026-12-03T11:30:35.545329Z"
+    "updated_at": "2026-12-04T07:58:32.288153Z"
   },
   {
     "id": "western-sovereign-107-police",
@@ -4078,7 +4089,7 @@
     "notes": "The police version of the Western Sovereign 107, a motorbike built for law enforcement on Leonida's roads. Back from earlier GTA games, it has room for the rider only.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/western-sovereign-107-police",
-    "updated_at": "2026-12-03T11:30:36.933285Z"
+    "updated_at": "2026-12-04T07:56:54.866413Z"
   },
   {
     "id": "western-zombie-chopper",
@@ -4089,7 +4100,7 @@
     "notes": "Western Motorcycle Company's Zombie Chopper is a motorbike styled after the Harley Davidson Fat Bob Custom. Back from earlier GTA games, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/western-zombie-chopper",
-    "updated_at": "2026-12-03T11:32:41.767444Z"
+    "updated_at": "2026-12-04T07:58:33.588181Z"
   },
   {
     "id": "willard-faction-custom-donk",
@@ -4100,7 +4111,7 @@
     "notes": "The Willard Faction Custom Donk is a muscle car with the look of the 1982-1987 Buick Regal. A series regular, it seats two and uses rear-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/willard-faction-custom-donk",
-    "updated_at": "2026-12-03T11:32:43.206903Z"
+    "updated_at": "2026-12-04T07:57:55.740039Z"
   },
   {
     "id": "willard-grouse-92",
@@ -4111,7 +4122,7 @@
     "notes": "Willard's Grouse '92 is a 1990s sedan styled after the 1992-1995 Buick Skylark. New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/willard-grouse-92",
-    "updated_at": "2026-12-03T11:28:03.987884Z"
+    "updated_at": "2026-12-04T07:54:51.642551Z"
   },
   {
     "id": "willard-lasso-90",
@@ -4122,7 +4133,7 @@
     "notes": "The Willard Lasso '90 is a 1990s coupe with the look of the 1990-1991 Buick Reatta convertible. First appearing in GTA 6, it seats two.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/willard-lasso-90",
-    "updated_at": "2026-12-03T11:28:50.236265Z"
+    "updated_at": "2026-12-04T07:54:52.762804Z"
   },
   {
     "id": "willard-moocher-83",
@@ -4133,7 +4144,7 @@
     "notes": "Willard's Moocher '83 is a 1980s van styled after the 1985 Fleetwood Southwind. New to the series in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/willard-moocher-83",
-    "updated_at": "2026-12-03T11:34:47.927277Z"
+    "updated_at": "2026-12-04T08:00:30.096988Z"
   },
   {
     "id": "willard-transient",
@@ -4144,7 +4155,7 @@
     "notes": "A sedan from Willard, modelled on the sixth-generation Buick Regal. A newcomer in GTA 6, it seats four.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/willard-transient",
-    "updated_at": "2026-12-03T11:27:31.996634Z"
+    "updated_at": "2026-12-04T07:54:29.325096Z"
   },
   {
     "id": "willard-trotter-95",
@@ -4155,7 +4166,7 @@
     "notes": "The Willard Trotter '95 is a 1990s van with the look of the Rexhall RoseAir. GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/willard-trotter-95",
-    "updated_at": "2026-12-03T11:35:02.467958Z"
+    "updated_at": "2026-12-04T08:00:20.526174Z"
   },
   {
     "id": "yakuruna",
@@ -4166,7 +4177,7 @@
     "notes": "The Yakuruna is a boat with the look of the Riva 86 Domino. GTA 6 is its first appearance in the series.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/yakuruna",
-    "updated_at": "2026-12-03T11:33:26.432549Z"
+    "updated_at": "2026-12-04T07:58:34.370289Z"
   },
   {
     "id": "zirconium-stratum",
@@ -4177,6 +4188,6 @@
     "notes": "A sedan from Zirconium, modelled on the Honda Accord station wagon. Returning from past games, it seats four and uses all-wheel drive.",
     "stats": {},
     "source": "https://gta6intel.com/vehicles/zirconium-stratum",
-    "updated_at": "2026-12-03T11:32:44.636949Z"
+    "updated_at": "2026-12-04T07:57:56.824751Z"
   }
 ]
